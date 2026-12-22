@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d7cfc6b0c9adea4384d8fab98c61d89, type: 3}
+  m_Name: UnitDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::GameThuThanh.Units.UnitDatabase
+  units:
+  - {fileID: 11400000, guid: f2c3368df35d49443a996c5d122667a1, type: 2}
+  - {fileID: 11400000, guid: a33617b831684d94a897b5802c28dde7, type: 2}
+  - {fileID: 11400000, guid: cfc6307cd5b84cd468b8730867485742, type: 2}
+  - {fileID: 11400000, guid: 009377d5c52783544b61f6d602308e1c, type: 2}
+  - {fileID: 11400000, guid: 63c82869ddd135f4e9d3b62fad11e934, type: 2}
+  - {fileID: 11400000, guid: 06bcb572c142e4246b1af2c37501a2f7, type: 2}
+  - {fileID: 11400000, guid: 109650a119ea3a34f85114a26c14e3a5, type: 2}
+  - {fileID: 11400000, guid: 102f580299d43e4428999c2ea0a7d394, type: 2}
+  - {fileID: 11400000, guid: e6407ba7ee576ed41bfdd3bcf496c801, type: 2}
+  - {fileID: 11400000, guid: e5dec92f20c49a140ab84c71762aa62d, type: 2}

@@ -1,0 +1,3207 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76de4344dbce49548b3ee240b782159b, type: 3}
+  m_Name: BattleFxLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::GameThuThanh.Battle.BattleFxLibrary
+  units:
+  - unitId: Archer
+    faction: 0
+    armor: 1
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: cd7fbfead9bfe784290dad74731f0908, type: 3}
+      - {fileID: 8300000, guid: 6e7d4491fa31fc84f8db10ed88cd5b0b, type: 3}
+      - {fileID: 8300000, guid: 8a424e523ecb16846a83a505c2d84c44, type: 3}
+      - {fileID: 8300000, guid: 03115deacd429ee42a0b307f5b2df314, type: 3}
+      - {fileID: 8300000, guid: db4213ff94c07584d9b3a3fd2a556caa, type: 3}
+      - {fileID: 8300000, guid: 5e798d6a2f5b1c0409ea664db43ba972, type: 3}
+      - {fileID: 8300000, guid: df2f4d27b7e0ec44391d5d79ea433a11, type: 3}
+      - {fileID: 8300000, guid: 4019822dd58616949bd1a4c44e745c60, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 4c266a8e1b55fed41a6bf919fd2c1dc0, type: 3}
+      - {fileID: 8300000, guid: fb98e4cbb3a30ec43abada47629923da, type: 3}
+      - {fileID: 8300000, guid: e1b7331eba3a1ca40a92063edb5ee239, type: 3}
+      - {fileID: 8300000, guid: 31d53b099a0727443bc8833449054ada, type: 3}
+      - {fileID: 8300000, guid: 9c8b536d126fa2b4aa681a7d92f6557a, type: 3}
+      - {fileID: 8300000, guid: 1218db8ed4f6bbc4a9858fbc9a178364, type: 3}
+      - {fileID: 8300000, guid: 3503a27411330e74ea06e506825053cb, type: 3}
+      - {fileID: 8300000, guid: edf76b9b675ea4448a5949a66f2dd69e, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 4
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 129c037bdbf531e41bcfe9ee58d489a0, type: 3}
+      - {fileID: 8300000, guid: 95c47577edbf00d4babc0b872666812d, type: 3}
+      - {fileID: 8300000, guid: f4f78dda5b6f4d34295f7265c4c9074a, type: 3}
+      - {fileID: 8300000, guid: b221df6d5789b7c499211b569e937c9e, type: 3}
+      - {fileID: 8300000, guid: 01380dfd26a165f478bb955c878aa98b, type: 3}
+      - {fileID: 8300000, guid: acddfd9f15709444db609034970dde22, type: 3}
+      - {fileID: 8300000, guid: 2ad1b2a9a1612c0468247b72e3036659, type: 3}
+      - {fileID: 8300000, guid: 527e8554c2f995e4a969aa73b58c930c, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 906826f6306809843a5df22751baa831, type: 3}
+      - {fileID: 8300000, guid: f49eb919f63677347b1dbc8d85e3697d, type: 3}
+      - {fileID: 8300000, guid: 40f7bba857134ea419a92ec1a14ff3a4, type: 3}
+      - {fileID: 8300000, guid: bf96e720179294d4093e98e3fe263536, type: 3}
+      - {fileID: 8300000, guid: aea57b3adcfe08d489822c001f5198c6, type: 3}
+      - {fileID: 8300000, guid: c328870cd59e5874ca6496bcdfe675a1, type: 3}
+      - {fileID: 8300000, guid: b8c3c77c2f402874ea63e9505e44c4a9, type: 3}
+      - {fileID: 8300000, guid: c11f2182b981607448b6ae1d8c679fc6, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 0f1f9596cf627ac4f86fd4fdcc9396e7, type: 3}
+      - {fileID: 8300000, guid: b5e02513fa51fe14f9dab43d713a3a2e, type: 3}
+      - {fileID: 8300000, guid: 9c422168de67b2b4b9bc7f9af2f16de4, type: 3}
+      - {fileID: 8300000, guid: b87ebf023d08293468484f39df6df7e5, type: 3}
+      - {fileID: 8300000, guid: 01edbe2fb0cdffd4eb1366a766cf35e7, type: 3}
+      - {fileID: 8300000, guid: 276c43386dba1934eb7cd343dbf72139, type: 3}
+      - {fileID: 8300000, guid: 6290182a5a2ea0b43b328505c782749d, type: 3}
+      - {fileID: 8300000, guid: e442caaeda130d9408848f4e4e98b046, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 1b24b0766d3dde44f8ae74d617fe75bc, type: 3}
+      - {fileID: 8300000, guid: 810071a6cb714834389eb9a6c3814f38, type: 3}
+      - {fileID: 8300000, guid: 66ec50c1b40b7534a8c166624e4b96ba, type: 3}
+      - {fileID: 8300000, guid: 0d70430de64bdad478ed6360478e1c21, type: 3}
+      - {fileID: 8300000, guid: 02b80a8c97be1094783ae6fbde3e9c8b, type: 3}
+      - {fileID: 8300000, guid: c0097a0f29aa6a145b65dec55cdc5c89, type: 3}
+      - {fileID: 8300000, guid: e03279b1ff9af9b428e85e66d162f05f, type: 3}
+      - {fileID: 8300000, guid: 1512114b9b4cd024ab987847020fd325, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: af2ee814ef2e9954c945655e2a4918f7, type: 3}
+      - {fileID: 8300000, guid: 5014994d7b9139f4b999032f8a9b71b7, type: 3}
+      - {fileID: 8300000, guid: cf1f564ea76a4194f98e1fe87041fd0d, type: 3}
+      - {fileID: 8300000, guid: 847ea3df901894745b54174e2aa9160b, type: 3}
+      - {fileID: 8300000, guid: d6289171e04732b47a4443957388c7c6, type: 3}
+      - {fileID: 8300000, guid: a463eec7bf8eb6a4e95472b268eb3612, type: 3}
+      - {fileID: 8300000, guid: 3117b91112ad2bd4387501a24d84ecd9, type: 3}
+      - {fileID: 8300000, guid: 3fff819a9f3e58b45b200fc30c2c89b6, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 859a4b2a7b0fe4c4f84c82b92d8ce1d4, type: 3}
+      - {fileID: 8300000, guid: bc9ee1db7f34ae24089ae50061f78d20, type: 3}
+      - {fileID: 8300000, guid: 15f45bd5f26be8948b431c41fd2d8ee5, type: 3}
+      - {fileID: 8300000, guid: cbd2e7b0fd1bfe649aeae6d1ef3ee3bb, type: 3}
+      - {fileID: 8300000, guid: a0787345f2dfdb24d98d189f0c0efbc2, type: 3}
+      - {fileID: 8300000, guid: 18985c3041cee944b975671550cc904a, type: 3}
+      - {fileID: 8300000, guid: 3ce62ce3405daae4bb4f0a9f3e69ad01, type: 3}
+      - {fileID: 8300000, guid: 7f20e593b099727438dbccda7eadcf4f, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2d4fd8a7855e3204799b8010a955cb7e, type: 3}
+      - {fileID: 8300000, guid: eef3b4217b81a2d49b3228d81adbc93a, type: 3}
+      - {fileID: 8300000, guid: df64193e446dd714f81b2597f46273bb, type: 3}
+      - {fileID: 8300000, guid: 748020c618fae9c4fbe5343c026d92c9, type: 3}
+      - {fileID: 8300000, guid: 86fd9e4ec932f104a9ed0f8ac8370b43, type: 3}
+      - {fileID: 8300000, guid: 4f7b2a3f49b1e6949ba9e62a69825148, type: 3}
+      - {fileID: 8300000, guid: 44c7473aa0c68be41bcbcc02a8fb5744, type: 3}
+      - {fileID: 8300000, guid: dc72c34c3c934ec4f955c94d3645adbe, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: 21300000, guid: b24994fc46f37084aab8556bb04c9b37, type: 3}
+      fps: 12
+      size: 0.672
+      rotateToVelocity: 1
+      rotationOffset: -35
+      speed: 11
+      arc: 1.4
+      trailColor: {r: 1, g: 1, b: 1, a: 0.25}
+      trailWidth: 0.05
+      trailTime: 0.12
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 75bf626e61924e54ca9a0f7e043aa898, type: 3}
+    bleeds: 1
+  - unitId: Mage
+    faction: 0
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: 025e945e64d97f0439eadf9aea2237b9, type: 3}
+      - {fileID: 8300000, guid: 9e88569797cc5c04e9cc6242bc01f8f8, type: 3}
+      - {fileID: 8300000, guid: 9231782a4b675f843b1af2e20fa60386, type: 3}
+      - {fileID: 8300000, guid: da9a92f3491e9624caf63d836ac08f3b, type: 3}
+      - {fileID: 8300000, guid: ccd5c648f062c6a4bb216686a86d0720, type: 3}
+      - {fileID: 8300000, guid: 73bb8e17ffd723746a8943348b140f33, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: a56b169b93f80e84390e2fc08f01b1e0, type: 3}
+      - {fileID: 8300000, guid: 15074fb12bdf43942aa622361e0e9a10, type: 3}
+      - {fileID: 8300000, guid: 31550b7731721d645a42ad6c0c070256, type: 3}
+      - {fileID: 8300000, guid: fdfcc95e2f48cee4185cbaf91c422482, type: 3}
+      - {fileID: 8300000, guid: 05b94691360a92041bb2f19dddbd0841, type: 3}
+      - {fileID: 8300000, guid: a0dd67f4e3bf3ad46918dafec20d7a54, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 553e583a84427954688ad42fb2eead48, type: 3}
+      - {fileID: 8300000, guid: 1b21b1e42d0ac144f8b80b700fa212a6, type: 3}
+      - {fileID: 8300000, guid: f8624fae871f5f74c961746980c40a5b, type: 3}
+      - {fileID: 8300000, guid: b51bf7c17ebf48d41ad697d3125adbe0, type: 3}
+      - {fileID: 8300000, guid: e29da03861d6f214ba4199e22ef6e68c, type: 3}
+      - {fileID: 8300000, guid: 093bf8aaf785a0542bebeffc801ebee0, type: 3}
+      - {fileID: 8300000, guid: 15cd2e13ec0e366498b196eb4681b22b, type: 3}
+      - {fileID: 8300000, guid: dc801caae439a674d926bfb76a578124, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 553e583a84427954688ad42fb2eead48, type: 3}
+      - {fileID: 8300000, guid: 1b21b1e42d0ac144f8b80b700fa212a6, type: 3}
+      - {fileID: 8300000, guid: f8624fae871f5f74c961746980c40a5b, type: 3}
+      - {fileID: 8300000, guid: b51bf7c17ebf48d41ad697d3125adbe0, type: 3}
+      - {fileID: 8300000, guid: e29da03861d6f214ba4199e22ef6e68c, type: 3}
+      - {fileID: 8300000, guid: 093bf8aaf785a0542bebeffc801ebee0, type: 3}
+      - {fileID: 8300000, guid: 15cd2e13ec0e366498b196eb4681b22b, type: 3}
+      - {fileID: 8300000, guid: dc801caae439a674d926bfb76a578124, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 553e583a84427954688ad42fb2eead48, type: 3}
+      - {fileID: 8300000, guid: 1b21b1e42d0ac144f8b80b700fa212a6, type: 3}
+      - {fileID: 8300000, guid: f8624fae871f5f74c961746980c40a5b, type: 3}
+      - {fileID: 8300000, guid: b51bf7c17ebf48d41ad697d3125adbe0, type: 3}
+      - {fileID: 8300000, guid: e29da03861d6f214ba4199e22ef6e68c, type: 3}
+      - {fileID: 8300000, guid: 093bf8aaf785a0542bebeffc801ebee0, type: 3}
+      - {fileID: 8300000, guid: 15cd2e13ec0e366498b196eb4681b22b, type: 3}
+      - {fileID: 8300000, guid: dc801caae439a674d926bfb76a578124, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 553e583a84427954688ad42fb2eead48, type: 3}
+      - {fileID: 8300000, guid: 1b21b1e42d0ac144f8b80b700fa212a6, type: 3}
+      - {fileID: 8300000, guid: f8624fae871f5f74c961746980c40a5b, type: 3}
+      - {fileID: 8300000, guid: b51bf7c17ebf48d41ad697d3125adbe0, type: 3}
+      - {fileID: 8300000, guid: e29da03861d6f214ba4199e22ef6e68c, type: 3}
+      - {fileID: 8300000, guid: 093bf8aaf785a0542bebeffc801ebee0, type: 3}
+      - {fileID: 8300000, guid: 15cd2e13ec0e366498b196eb4681b22b, type: 3}
+      - {fileID: 8300000, guid: dc801caae439a674d926bfb76a578124, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: 68ef01bd997206140ae2d595c19aaff0, type: 3}
+      - {fileID: 8300000, guid: 1470f4696414a3b458826885c32db1c0, type: 3}
+      - {fileID: 8300000, guid: 521589ee0de3c154d9ddbf3588f1385a, type: 3}
+      - {fileID: 8300000, guid: 17aecb20c6bc82c4eb7888710f62ebd5, type: 3}
+      - {fileID: 8300000, guid: b40f8fa2d9542c84aaa3b01e6473bef8, type: 3}
+      - {fileID: 8300000, guid: d61ea079ec1b911458fc4689183978e4, type: 3}
+      - {fileID: 8300000, guid: 3a2c0b122662bae4383e264163e5d038, type: 3}
+      - {fileID: 8300000, guid: 31561e28cab96ea4ab33d21d73bdf2ed, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 68ef01bd997206140ae2d595c19aaff0, type: 3}
+      - {fileID: 8300000, guid: 1470f4696414a3b458826885c32db1c0, type: 3}
+      - {fileID: 8300000, guid: 521589ee0de3c154d9ddbf3588f1385a, type: 3}
+      - {fileID: 8300000, guid: 17aecb20c6bc82c4eb7888710f62ebd5, type: 3}
+      - {fileID: 8300000, guid: b40f8fa2d9542c84aaa3b01e6473bef8, type: 3}
+      - {fileID: 8300000, guid: d61ea079ec1b911458fc4689183978e4, type: 3}
+      - {fileID: 8300000, guid: 3a2c0b122662bae4383e264163e5d038, type: 3}
+      - {fileID: 8300000, guid: 31561e28cab96ea4ab33d21d73bdf2ed, type: 3}
+      volume: 0.65
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2d04513448a94e24cbccdf92e8157e7f, type: 3}
+      - {fileID: 8300000, guid: 84c748a4521b3b1448d4075eefba6409, type: 3}
+      - {fileID: 8300000, guid: 2a71b72a17c6a7a42a7b40d9111d8864, type: 3}
+      - {fileID: 8300000, guid: 0507aec709e86de4ab733abdf2903563, type: 3}
+      - {fileID: 8300000, guid: 1f11e1d1b85860d48be801846ecd3ede, type: 3}
+      - {fileID: 8300000, guid: 129c4253c23c1e844b9f25673b6b6a91, type: 3}
+      - {fileID: 8300000, guid: dde615c6d402443459b80b5a28d8a955, type: 3}
+      - {fileID: 8300000, guid: bfa618296c014b349b7aa5089a82333f, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: 1158214822, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -2041979535, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1936943055, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1925562508, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1680330616, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -597633404, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -2025708918, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -497010106, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1656185313, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1474862494, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1357199277, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -646914190, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1236219372, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -12341139, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -250013006, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1692817024, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      fps: 24
+      size: 1.5
+      tint: {r: 0.7, g: 0.85, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: 891477900, guid: 6178bffa5740f5642b6a2fa06069b56a, type: 3}
+      - {fileID: -248879841, guid: 6178bffa5740f5642b6a2fa06069b56a, type: 3}
+      - {fileID: -1483006151, guid: 6178bffa5740f5642b6a2fa06069b56a, type: 3}
+      - {fileID: -468157151, guid: 6178bffa5740f5642b6a2fa06069b56a, type: 3}
+      fps: 12
+      size: 0.6656
+      rotateToVelocity: 0
+      rotationOffset: 0
+      speed: 8
+      arc: 0.5
+      trailColor: {r: 0.55, g: 0.75, b: 1, a: 0.6}
+      trailWidth: 0.22
+      trailTime: 0.15
+      splashRadius: 0.9
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 633750c20dd04264381524ae091efd6a, type: 3}
+    - {fileID: 21300000, guid: 47c43d9efd3a59c47ab1bbb45cc493e1, type: 3}
+    - {fileID: 21300000, guid: e6eb0b070a82d4040a13b077ef27d121, type: 3}
+    bleeds: 1
+  - unitId: Archmage
+    faction: 0
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: 09007773ca0353d4aa9d1b0d02f053a3, type: 3}
+      - {fileID: 8300000, guid: 4c593a6dbf5be454589c3333c0935a85, type: 3}
+      - {fileID: 8300000, guid: e0a048571f9af6e4bb168461be4e738a, type: 3}
+      - {fileID: 8300000, guid: 3a60f50d974695349a620650053fe461, type: 3}
+      - {fileID: 8300000, guid: 7c6b9207ed3aa9347bceeff96cc40558, type: 3}
+      - {fileID: 8300000, guid: 45878009932ea4c4a8aaf370aa70d3f1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 5fd4a1aafacae56408b4832df1289d46, type: 3}
+      - {fileID: 8300000, guid: 820cede99b9d0794e9e80c470d0cd429, type: 3}
+      - {fileID: 8300000, guid: 5779539a957dcc847976204c3cc2ff82, type: 3}
+      - {fileID: 8300000, guid: 0f83724bc9222b542a3576df4e53d40a, type: 3}
+      - {fileID: 8300000, guid: 79966b0408020144cbc6582e4a82ae87, type: 3}
+      - {fileID: 8300000, guid: 6fb5cd2eeab2c874cb1406205875f3b5, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 91ce54f90d223f94e85b9699b3ec8dcd, type: 3}
+      - {fileID: 8300000, guid: aebbfb43c04d075438086cc5cf25fc7f, type: 3}
+      - {fileID: 8300000, guid: e37ab52635cc3ed46b2680367ed6a5f4, type: 3}
+      - {fileID: 8300000, guid: 1a992d90e7e9b98449971ca31a81adc4, type: 3}
+      - {fileID: 8300000, guid: 820670ed9acc70b4da297e684f234a6f, type: 3}
+      - {fileID: 8300000, guid: d319e0eebc3b8b94eabbb8c43f08328f, type: 3}
+      - {fileID: 8300000, guid: cb74692251e79d8499265766a47a0e10, type: 3}
+      - {fileID: 8300000, guid: 59ef4adcd20b14244b38c90d5268430a, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 91ce54f90d223f94e85b9699b3ec8dcd, type: 3}
+      - {fileID: 8300000, guid: aebbfb43c04d075438086cc5cf25fc7f, type: 3}
+      - {fileID: 8300000, guid: e37ab52635cc3ed46b2680367ed6a5f4, type: 3}
+      - {fileID: 8300000, guid: 1a992d90e7e9b98449971ca31a81adc4, type: 3}
+      - {fileID: 8300000, guid: 820670ed9acc70b4da297e684f234a6f, type: 3}
+      - {fileID: 8300000, guid: d319e0eebc3b8b94eabbb8c43f08328f, type: 3}
+      - {fileID: 8300000, guid: cb74692251e79d8499265766a47a0e10, type: 3}
+      - {fileID: 8300000, guid: 59ef4adcd20b14244b38c90d5268430a, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 91ce54f90d223f94e85b9699b3ec8dcd, type: 3}
+      - {fileID: 8300000, guid: aebbfb43c04d075438086cc5cf25fc7f, type: 3}
+      - {fileID: 8300000, guid: e37ab52635cc3ed46b2680367ed6a5f4, type: 3}
+      - {fileID: 8300000, guid: 1a992d90e7e9b98449971ca31a81adc4, type: 3}
+      - {fileID: 8300000, guid: 820670ed9acc70b4da297e684f234a6f, type: 3}
+      - {fileID: 8300000, guid: d319e0eebc3b8b94eabbb8c43f08328f, type: 3}
+      - {fileID: 8300000, guid: cb74692251e79d8499265766a47a0e10, type: 3}
+      - {fileID: 8300000, guid: 59ef4adcd20b14244b38c90d5268430a, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 91ce54f90d223f94e85b9699b3ec8dcd, type: 3}
+      - {fileID: 8300000, guid: aebbfb43c04d075438086cc5cf25fc7f, type: 3}
+      - {fileID: 8300000, guid: e37ab52635cc3ed46b2680367ed6a5f4, type: 3}
+      - {fileID: 8300000, guid: 1a992d90e7e9b98449971ca31a81adc4, type: 3}
+      - {fileID: 8300000, guid: 820670ed9acc70b4da297e684f234a6f, type: 3}
+      - {fileID: 8300000, guid: d319e0eebc3b8b94eabbb8c43f08328f, type: 3}
+      - {fileID: 8300000, guid: cb74692251e79d8499265766a47a0e10, type: 3}
+      - {fileID: 8300000, guid: 59ef4adcd20b14244b38c90d5268430a, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: d9bb67ec7b608664a84b8f7b4411bf08, type: 3}
+      - {fileID: 8300000, guid: a7d32caa0bff22d4cabf9ca0338c5304, type: 3}
+      - {fileID: 8300000, guid: 49b1b7423a0f03e499b6e77378884d7a, type: 3}
+      - {fileID: 8300000, guid: f907ce238fb1c7544b42e40faa689dcb, type: 3}
+      - {fileID: 8300000, guid: ee66002703bd1c949b1c428dadf60ade, type: 3}
+      - {fileID: 8300000, guid: 6ed98826d34c90447954d94f10318746, type: 3}
+      - {fileID: 8300000, guid: 6b632236c4f8fda4f9c2e1df6f49dfa4, type: 3}
+      - {fileID: 8300000, guid: 9fbfee7af16cef94795364697c2bb5c4, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: d1f6b50c762be2a4195b78908469d593, type: 3}
+      - {fileID: 8300000, guid: 9fc548633b9fd814088a4ca4071e8e08, type: 3}
+      - {fileID: 8300000, guid: 4324b75fd89640b4db3e4d3379995016, type: 3}
+      - {fileID: 8300000, guid: 12953f0c14347c94cbdbdb9a688539e2, type: 3}
+      volume: 0.75
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: fe635bea12a038347aeac2015060c9e8, type: 3}
+      - {fileID: 8300000, guid: e2d91b9525d4f334ca45e91e0b03d472, type: 3}
+      - {fileID: 8300000, guid: 71aea97ad277a614f87d74d2596b6157, type: 3}
+      - {fileID: 8300000, guid: 4714eb3abaab23e4aa57387f64fb08cd, type: 3}
+      - {fileID: 8300000, guid: 2954c6d89bfd92d4ca130cd9e3b13d19, type: 3}
+      - {fileID: 8300000, guid: 1710b5c5f104f9e4bbf9562fd0aefce9, type: 3}
+      - {fileID: 8300000, guid: 5c4c8e6f7ce9ab54e91a84e9854d0844, type: 3}
+      - {fileID: 8300000, guid: fe9a3834b16c4f144b675bcd213461c1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: -881149450, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -221645546, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -653418134, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -1852356774, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -664811480, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 2020233077, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 614161323, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -677698924, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 2121934624, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 220393831, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -982446284, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 121161910, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -1804719547, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 656325015, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 1842569475, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 121139208, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      fps: 24
+      size: 2.2
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames:
+      - {fileID: 2043747039, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1567096457, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 510894571, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -1271168192, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1591127845, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 586140699, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -690758591, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1629857499, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1142896575, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -893044718, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -901857959, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -97890874, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -1381912390, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -642860229, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -165093349, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 2026922883, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      fps: 24
+      size: 2.4
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: 1137817948, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1676741431, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 954532463, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1063440163, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1197350209, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -915102740, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1913171644, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 307948607, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -2096186610, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1624936366, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1500076466, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -937164090, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -112538587, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -915161475, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1751123857, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1127093246, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      fps: 24
+      size: 1
+      rotateToVelocity: 1
+      rotationOffset: 90
+      speed: 7
+      arc: 0.8
+      trailColor: {r: 1, g: 0.55, b: 0.15, a: 0.7}
+      trailWidth: 0.3
+      trailTime: 0.2
+      splashRadius: 1.4
+      splashDamage: 0.6
+    corpses: []
+    bleeds: 1
+  - unitId: Knight
+    faction: 0
+    armor: 2
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 37abfa141aaada64686e195e540643c0, type: 3}
+      - {fileID: 8300000, guid: 3456adf8e3e87904bb72f6996be85c1f, type: 3}
+      - {fileID: 8300000, guid: 03429663f8a73e742b9e2e06716b5166, type: 3}
+      - {fileID: 8300000, guid: 0c7293b7651eacb4cbee5869d784f01f, type: 3}
+      - {fileID: 8300000, guid: e55f9789b3d67d64593a365e34116658, type: 3}
+      - {fileID: 8300000, guid: 72048df2ca81e4946bbe44fb57c46ac1, type: 3}
+      - {fileID: 8300000, guid: aa2e020d4a1e9af4d81a1296d0176813, type: 3}
+      - {fileID: 8300000, guid: 961d7d0e37f0b5f45902e151b3fa18df, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 018969a7585a65941b5e032021914ab0, type: 3}
+      - {fileID: 8300000, guid: cbfc14817dc6d714784073d3561cfee1, type: 3}
+      - {fileID: 8300000, guid: d1ce6012aed221843b5d796a2fe1b0eb, type: 3}
+      - {fileID: 8300000, guid: 3291cce0c628e04439d2d6bf2d8bea71, type: 3}
+      - {fileID: 8300000, guid: 7eb2c0e4697b8784bad6531235d2bd0b, type: 3}
+      - {fileID: 8300000, guid: 651d60c47d8cc2c4eb2d2f7d56ad1ce0, type: 3}
+      - {fileID: 8300000, guid: 04f354f4796ca2b4ea27b52d94f5f16e, type: 3}
+      - {fileID: 8300000, guid: d097a816655b665428931d8e5edc2afc, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: fd3c9a359ce429f47ab57947d3819c4b, type: 3}
+      - {fileID: 8300000, guid: 07ff5699fd98acf4da3c76349eb44ed0, type: 3}
+      - {fileID: 8300000, guid: 546fb5589cd105d40a02ed7cc5363f89, type: 3}
+      - {fileID: 8300000, guid: 56d3e11b124eb4e40bc4cc8bf07320e0, type: 3}
+      - {fileID: 8300000, guid: 7e4f36916d1aaed41864b4dbd46e105d, type: 3}
+      - {fileID: 8300000, guid: 18fdebff9d8f0604cab6d0b376f5579d, type: 3}
+      - {fileID: 8300000, guid: bdfa7a56dec5e7145bd86ea5d8b5a308, type: 3}
+      - {fileID: 8300000, guid: b688ab2466406e2429365a1782c3c3f7, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: fd3c9a359ce429f47ab57947d3819c4b, type: 3}
+      - {fileID: 8300000, guid: 07ff5699fd98acf4da3c76349eb44ed0, type: 3}
+      - {fileID: 8300000, guid: 546fb5589cd105d40a02ed7cc5363f89, type: 3}
+      - {fileID: 8300000, guid: 56d3e11b124eb4e40bc4cc8bf07320e0, type: 3}
+      - {fileID: 8300000, guid: 7e4f36916d1aaed41864b4dbd46e105d, type: 3}
+      - {fileID: 8300000, guid: 18fdebff9d8f0604cab6d0b376f5579d, type: 3}
+      - {fileID: 8300000, guid: bdfa7a56dec5e7145bd86ea5d8b5a308, type: 3}
+      - {fileID: 8300000, guid: b688ab2466406e2429365a1782c3c3f7, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: 1db3866f6e0761b4e94628e92cff45c8, type: 3}
+      - {fileID: 8300000, guid: 17948a22cfeb47b419d81dab05c37d40, type: 3}
+      - {fileID: 8300000, guid: 0c9c273f7b93f46498478f7b45426b40, type: 3}
+      - {fileID: 8300000, guid: 4e90d31bc8c1d81468b6364ed288dd8a, type: 3}
+      - {fileID: 8300000, guid: dabaccff8b43fe04e8057c4d08372f80, type: 3}
+      - {fileID: 8300000, guid: 78e9df1dad51de9489dac60733726100, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: f2bf63135f0d50e4e8cf2b6d9d126527, type: 3}
+      - {fileID: 8300000, guid: b8b86fe4e3fd7fa499c765030da379bd, type: 3}
+      - {fileID: 8300000, guid: 695d86fd47373f14e945f46c2298d299, type: 3}
+      - {fileID: 8300000, guid: 369248a47d11c784d91312ddacb6e274, type: 3}
+      - {fileID: 8300000, guid: 70efcaec92bac3a4db33a75ad4ff5a7f, type: 3}
+      - {fileID: 8300000, guid: 6771536f199f4af4d90a66e75145b15c, type: 3}
+      - {fileID: 8300000, guid: d05b867f8bb68194eb9fb275129fb2a6, type: 3}
+      - {fileID: 8300000, guid: 53f3235eb55c22b449af38a6fa959375, type: 3}
+      - {fileID: 8300000, guid: d253959119efe794d8158c34704fb829, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 011fa3f254a568e4f9c716e9cd48175e, type: 3}
+    - {fileID: 21300000, guid: 79913a8b2267feb47bf1e79b37bcd109, type: 3}
+    - {fileID: 21300000, guid: ecf21539b0832bf4fa311a144e796c4b, type: 3}
+    bleeds: 1
+  - unitId: Paladin
+    faction: 0
+    armor: 2
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: a05cd6da5d0debb43898407ee213b686, type: 3}
+      - {fileID: 8300000, guid: 9fe7a7ca9e870ea4284decc1d8e8ca70, type: 3}
+      - {fileID: 8300000, guid: 967d7c7afd87a1e46840b3fbcf3a728f, type: 3}
+      - {fileID: 8300000, guid: 0a06e8ecd86ed4a438fe2eaff1348607, type: 3}
+      - {fileID: 8300000, guid: a533ce2e068fb4247b3874e4baffe843, type: 3}
+      - {fileID: 8300000, guid: d69dea60f65a2214dbf77416b4195666, type: 3}
+      - {fileID: 8300000, guid: 0e59fa784e33a7d439d6353aabbf2bc3, type: 3}
+      - {fileID: 8300000, guid: 2ad08ce8a7a2d30439aed08a662a0367, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: b161b67a5ca912e4096fd0c319946bbd, type: 3}
+      - {fileID: 8300000, guid: 4f186de76e64873448dcab50bd4459c0, type: 3}
+      - {fileID: 8300000, guid: 6f45a81814c76b4488b69dca4e8f8dcd, type: 3}
+      - {fileID: 8300000, guid: 8064b5cd54ca39646a90427cdfdb06d7, type: 3}
+      - {fileID: 8300000, guid: 316918a97de80c4478ec4a9709f9bdc2, type: 3}
+      - {fileID: 8300000, guid: fab9860a8c16ea843b5cb11875da573a, type: 3}
+      - {fileID: 8300000, guid: a89aeac49d927624fa94953397f3c9e9, type: 3}
+      - {fileID: 8300000, guid: 293b4e1840ce7664aa24e2b0870de459, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 005bfed44e132ee4499eb5ec25737f6e, type: 3}
+      - {fileID: 8300000, guid: 94f323f1e874c5e47b26c08320a3f2d4, type: 3}
+      - {fileID: 8300000, guid: a8c7c059cbe525249834a0ebca742475, type: 3}
+      - {fileID: 8300000, guid: cf1c662290bb15e4a8652d1006dbbd16, type: 3}
+      - {fileID: 8300000, guid: a91a7a9459f67c6419ad2625e0b9bc47, type: 3}
+      - {fileID: 8300000, guid: 3d67ab30188879f4cb398f92b2e0e668, type: 3}
+      - {fileID: 8300000, guid: dd5713b396325e9478a035b3c9913198, type: 3}
+      - {fileID: 8300000, guid: 98eaffc3578dc794995cdc2d6b2e91e1, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 005bfed44e132ee4499eb5ec25737f6e, type: 3}
+      - {fileID: 8300000, guid: 94f323f1e874c5e47b26c08320a3f2d4, type: 3}
+      - {fileID: 8300000, guid: a8c7c059cbe525249834a0ebca742475, type: 3}
+      - {fileID: 8300000, guid: cf1c662290bb15e4a8652d1006dbbd16, type: 3}
+      - {fileID: 8300000, guid: a91a7a9459f67c6419ad2625e0b9bc47, type: 3}
+      - {fileID: 8300000, guid: 3d67ab30188879f4cb398f92b2e0e668, type: 3}
+      - {fileID: 8300000, guid: dd5713b396325e9478a035b3c9913198, type: 3}
+      - {fileID: 8300000, guid: 98eaffc3578dc794995cdc2d6b2e91e1, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: ffd969d2325c9774aae685d1cb13336d, type: 3}
+      - {fileID: 8300000, guid: 8a27a811e39a49840847ec158f2ae965, type: 3}
+      - {fileID: 8300000, guid: 3a531574485dcc14aba083be1e641480, type: 3}
+      - {fileID: 8300000, guid: 419387fed645ca54283daa852800d344, type: 3}
+      - {fileID: 8300000, guid: 243e58ec261794e4dab558dbfb92013f, type: 3}
+      - {fileID: 8300000, guid: 1d15d9bf823a56a488d0aca0f71fe2f3, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: fda09c27df3c8ca40a88dd8c8df7b4f4, type: 3}
+      - {fileID: 8300000, guid: 838c72811e986c549b3317aa2005eb2b, type: 3}
+      - {fileID: 8300000, guid: a3d3ba0c59f64ad4bb038d86894d3ad4, type: 3}
+      - {fileID: 8300000, guid: ae637352cc514224e82b6ec879d805e7, type: 3}
+      - {fileID: 8300000, guid: 56b74bd7b9f57bb4a83fac4fe6d31080, type: 3}
+      - {fileID: 8300000, guid: 61e23df04572b0c41b306bbbc0bca615, type: 3}
+      - {fileID: 8300000, guid: 90ef93d9b6a5e264d9cef82e57bde61f, type: 3}
+      - {fileID: 8300000, guid: 59839dbbfb963b64d805c689368778be, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: 1313623978, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 41117249, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 1070762712, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 239095090, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: -1372054213, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 1739454352, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      fps: 14
+      size: 1.4
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 0c40841fde74a1846bd3dd18abfeb689, type: 3}
+    - {fileID: 21300000, guid: c4b375467a0fccb4fb00e0c853f866c4, type: 3}
+    - {fileID: 21300000, guid: 37fe1b8fb0c18f243bda8c9c045d25ed, type: 3}
+    bleeds: 1
+  - unitId: Cavalryman
+    faction: 0
+    armor: 3
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: d31adace39662f94ab0896d16896eef1, type: 3}
+      - {fileID: 8300000, guid: d38525d39517f5a42955f789bf02fc47, type: 3}
+      - {fileID: 8300000, guid: c1c31f088fefad94891bdda10efdae7c, type: 3}
+      - {fileID: 8300000, guid: 71e6301167ba6de499ba7bbef31585d8, type: 3}
+      - {fileID: 8300000, guid: b9cd8646641cfc1449f597ec9118abf6, type: 3}
+      - {fileID: 8300000, guid: 320e710bfbf7f85499635634f8833bf3, type: 3}
+      - {fileID: 8300000, guid: 865d4018b47fc064b9a62dc0a8c2476b, type: 3}
+      - {fileID: 8300000, guid: 8df47aee04e2b6e4aa4840a7c5a2f8fc, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 09d26a8bc093fb041b007db17fe104e2, type: 3}
+      - {fileID: 8300000, guid: 62e328cb84515f041a7c373ac3d9c7f9, type: 3}
+      - {fileID: 8300000, guid: 7a594747d9cb2624781a230dbf24a978, type: 3}
+      - {fileID: 8300000, guid: 07922e979a7ad304cb1203a648792a58, type: 3}
+      - {fileID: 8300000, guid: 6c5e33a00702ca342bb9fe1ce0a7165d, type: 3}
+      - {fileID: 8300000, guid: 78d293dbbc67cbd4e81b32cdde82be58, type: 3}
+      - {fileID: 8300000, guid: 36619e20574400642a26b2288b38ac69, type: 3}
+      - {fileID: 8300000, guid: 5afd434c267d1e64b800363e56fbc4bd, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 072b2de5991f51a438150f053d81f39a, type: 3}
+      - {fileID: 8300000, guid: 020d0908d865064429d2dca055aa5c03, type: 3}
+      - {fileID: 8300000, guid: b276ca17e43854e4b94551692a401a4b, type: 3}
+      - {fileID: 8300000, guid: ecaad7d1a780c5940a326f5afba19515, type: 3}
+      - {fileID: 8300000, guid: 4c44bb9cee70f9b4390cc5a604ecb2ad, type: 3}
+      - {fileID: 8300000, guid: 0f6da715b59d16040998a7fa4a11a34a, type: 3}
+      - {fileID: 8300000, guid: 02c43f3e315acbc4a98d4bc71c04138f, type: 3}
+      - {fileID: 8300000, guid: 41f0a5c1c71a69c4c908ba97a5a8f65b, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 072b2de5991f51a438150f053d81f39a, type: 3}
+      - {fileID: 8300000, guid: 020d0908d865064429d2dca055aa5c03, type: 3}
+      - {fileID: 8300000, guid: b276ca17e43854e4b94551692a401a4b, type: 3}
+      - {fileID: 8300000, guid: ecaad7d1a780c5940a326f5afba19515, type: 3}
+      - {fileID: 8300000, guid: 4c44bb9cee70f9b4390cc5a604ecb2ad, type: 3}
+      - {fileID: 8300000, guid: 0f6da715b59d16040998a7fa4a11a34a, type: 3}
+      - {fileID: 8300000, guid: 02c43f3e315acbc4a98d4bc71c04138f, type: 3}
+      - {fileID: 8300000, guid: 41f0a5c1c71a69c4c908ba97a5a8f65b, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: debb2fa561728ac44bea9445f351ffe7, type: 3}
+      - {fileID: 8300000, guid: 0fde5331d97df9f4b8f3aee6e217475a, type: 3}
+      - {fileID: 8300000, guid: 3f186995762d283459ade785335a2cb4, type: 3}
+      - {fileID: 8300000, guid: d8477879b6cc690468997ed355beec72, type: 3}
+      - {fileID: 8300000, guid: 62c85b3752ddd9d48a01be076770a75d, type: 3}
+      - {fileID: 8300000, guid: 64188403525be9941bceda607a722e35, type: 3}
+      - {fileID: 8300000, guid: b5dc059c43d2fbe41aa2c0a26be9ffae, type: 3}
+      - {fileID: 8300000, guid: 358be3aa71257a847a109aba12314494, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: d927885ad65036b428d50070aaacc73b, type: 3}
+      - {fileID: 8300000, guid: ca67369ad14541d4a9eb5349d5657ffe, type: 3}
+      - {fileID: 8300000, guid: 0da001b916224614b86e37ee60627b7b, type: 3}
+      - {fileID: 8300000, guid: afb31e90c8007ff4587226e6ad156e10, type: 3}
+      - {fileID: 8300000, guid: 10f4da77d15df954bbd9ab21cc534541, type: 3}
+      - {fileID: 8300000, guid: 8a0e86fbea09b414087dcdd712cb42c0, type: 3}
+      volume: 0.65
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips:
+      - {fileID: 8300000, guid: 688afdfcea338074786831cf07a388cb, type: 3}
+      - {fileID: 8300000, guid: 0db4e5cbddf229744bb329576f87d81a, type: 3}
+      - {fileID: 8300000, guid: 07dd4d2d0e494f94191ea5f329db4c58, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 2
+    chargeHit:
+      clips:
+      - {fileID: 8300000, guid: e313eb822960bc5488f9946f59a15792, type: 3}
+      - {fileID: 8300000, guid: 9c1e0cb916136ca439f1919c9db11b52, type: 3}
+      - {fileID: 8300000, guid: 698642c515ab2d24fa12cbb9679c567e, type: 3}
+      - {fileID: 8300000, guid: f7183eacf16ab56468daafbcfac5ef00, type: 3}
+      - {fileID: 8300000, guid: 635da08514c8fc042bdd0aeaa904e207, type: 3}
+      - {fileID: 8300000, guid: f8c4685aaec01a7439457a5167e3de82, type: 3}
+      - {fileID: 8300000, guid: f637ffb4cb27c174abc35c72bc70f605, type: 3}
+      - {fileID: 8300000, guid: 604b747429482c749bef56dd1ef23f75, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: a00634b8800257b4ca5b8e2879964e6a, type: 3}
+      - {fileID: 8300000, guid: 9cdb86183de4e404a914068199bd430b, type: 3}
+      - {fileID: 8300000, guid: 6e59a14cb1f057a42a6445affd06a0a4, type: 3}
+      - {fileID: 8300000, guid: 3818695442643f445a9832b9ff159a22, type: 3}
+      - {fileID: 8300000, guid: e9f8cea22e95e664eafb43b067955b97, type: 3}
+      - {fileID: 8300000, guid: 72014b22663640446b92aec6a2a0c9c0, type: 3}
+      - {fileID: 8300000, guid: 27e675bc31c89624c924321e33923c28, type: 3}
+      - {fileID: 8300000, guid: e994c52c7ce51ff4395a4d82f7f123d0, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: fd5fabe598d387f47b14a3fa753537ac, type: 3}
+    - {fileID: 21300000, guid: 5e9e660ffd1032548b7e05f27e23f1e4, type: 3}
+    - {fileID: 21300000, guid: 2a79b9ef4b87123439d32b53dc51b061, type: 3}
+    bleeds: 1
+  - unitId: Peasant
+    faction: 0
+    armor: 1
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: b6980b1d7a3e41042a7bb4e9c1336928, type: 3}
+      - {fileID: 8300000, guid: 1e6319ae0b2a69042ac59d34f053c720, type: 3}
+      - {fileID: 8300000, guid: ee315335448741049a524ee063229607, type: 3}
+      - {fileID: 8300000, guid: 927cb861cabf9e547ae20aad0e90bd9f, type: 3}
+      - {fileID: 8300000, guid: 449a91c3106441c4b85f6558c8f15532, type: 3}
+      - {fileID: 8300000, guid: a7a7e09634ba08e4a8c4ea10ca63f51c, type: 3}
+      - {fileID: 8300000, guid: ffdf937dc036b6246b9726d6b2f9c780, type: 3}
+      - {fileID: 8300000, guid: ee9ca18181477de4a9343efb5cd8860f, type: 3}
+      - {fileID: 8300000, guid: 2a4e9be103ec8244e9e3703698f0242d, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: b6980b1d7a3e41042a7bb4e9c1336928, type: 3}
+      - {fileID: 8300000, guid: 1e6319ae0b2a69042ac59d34f053c720, type: 3}
+      - {fileID: 8300000, guid: ee315335448741049a524ee063229607, type: 3}
+      - {fileID: 8300000, guid: 927cb861cabf9e547ae20aad0e90bd9f, type: 3}
+      - {fileID: 8300000, guid: 449a91c3106441c4b85f6558c8f15532, type: 3}
+      - {fileID: 8300000, guid: a7a7e09634ba08e4a8c4ea10ca63f51c, type: 3}
+      - {fileID: 8300000, guid: ffdf937dc036b6246b9726d6b2f9c780, type: 3}
+      - {fileID: 8300000, guid: ee9ca18181477de4a9343efb5cd8860f, type: 3}
+      - {fileID: 8300000, guid: 2a4e9be103ec8244e9e3703698f0242d, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: ffb99c322481e664eb1d8774a5359ab0, type: 3}
+      - {fileID: 8300000, guid: 016db74fc93618145a1cf4438fa3688f, type: 3}
+      - {fileID: 8300000, guid: 39052fc33a2f9054fa2430a5ad42e8fb, type: 3}
+      - {fileID: 8300000, guid: ec931f8421dc8f64ba5bf7c935e2779e, type: 3}
+      - {fileID: 8300000, guid: f32e1acce462b58439e9fe038427db0b, type: 3}
+      - {fileID: 8300000, guid: 4dbdc1608d3b3ae429ac8a68d471f798, type: 3}
+      - {fileID: 8300000, guid: 5e04ec4091e8d1144b2471a333c6df3e, type: 3}
+      - {fileID: 8300000, guid: 1c2e61c69ecf143418d3ded973ab7f8b, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: b6980b1d7a3e41042a7bb4e9c1336928, type: 3}
+      - {fileID: 8300000, guid: 1e6319ae0b2a69042ac59d34f053c720, type: 3}
+      - {fileID: 8300000, guid: ee315335448741049a524ee063229607, type: 3}
+      - {fileID: 8300000, guid: 927cb861cabf9e547ae20aad0e90bd9f, type: 3}
+      - {fileID: 8300000, guid: 449a91c3106441c4b85f6558c8f15532, type: 3}
+      - {fileID: 8300000, guid: a7a7e09634ba08e4a8c4ea10ca63f51c, type: 3}
+      - {fileID: 8300000, guid: ffdf937dc036b6246b9726d6b2f9c780, type: 3}
+      - {fileID: 8300000, guid: ee9ca18181477de4a9343efb5cd8860f, type: 3}
+      - {fileID: 8300000, guid: 2a4e9be103ec8244e9e3703698f0242d, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: b69d7f0154d4b7e45b0161df8ecad97d, type: 3}
+      - {fileID: 8300000, guid: b3f05814f9f974f4786a64934489fd60, type: 3}
+      - {fileID: 8300000, guid: 7c043559dee2e794da2d40f5b3883114, type: 3}
+      - {fileID: 8300000, guid: 838d957c899892347ae77cbb4e2fafa4, type: 3}
+      - {fileID: 8300000, guid: 43971a2e4abb6cd4590e2eddd425f640, type: 3}
+      - {fileID: 8300000, guid: 67e66a6fbdc2d7a4bad2c8ab71ebcec4, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2b6e94f1622b9d54185844c04c4af930, type: 3}
+      - {fileID: 8300000, guid: 84a4eed0946290d46ad61e2bb6137ef8, type: 3}
+      - {fileID: 8300000, guid: def469c0fd35f2045aa7f735b5fb8c7c, type: 3}
+      - {fileID: 8300000, guid: cd5489c1a6664a0498f0ac55d20a62b5, type: 3}
+      - {fileID: 8300000, guid: 4b07ea8a33fc2ea4194e67326cdb8e11, type: 3}
+      - {fileID: 8300000, guid: 151f82dc2d443a243905642a25a344f9, type: 3}
+      - {fileID: 8300000, guid: a8b9ef838e889144488c7d8dcdaef0f4, type: 3}
+      - {fileID: 8300000, guid: df836472e3ff86f4ead259e8515647fe, type: 3}
+      - {fileID: 8300000, guid: eb2150b9f53a1c84898a8257df512645, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 6696be17f6879d84fb795b8e37913d60, type: 3}
+    - {fileID: 21300000, guid: 196900b3a8276174b9c27e573f080cc3, type: 3}
+    - {fileID: 21300000, guid: 01be5b9ea7d353645bbf6e7474885b34, type: 3}
+    bleeds: 1
+  - unitId: Wizard
+    faction: 0
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: 2514a563f2d421a4eb4c1c2c3037e4a4, type: 3}
+      - {fileID: 8300000, guid: 402b839d7a08ed243ac96f398ce44e8b, type: 3}
+      - {fileID: 8300000, guid: 507fb3973be671c48a23f35453c64868, type: 3}
+      - {fileID: 8300000, guid: 0634645fcaa0ff54fb0e2fc876dff95b, type: 3}
+      volume: 0.4
+      pitchJitter: 0.06
+      maxVoices: 2
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 8e72c396f43122f4faf707a0e83174fe, type: 3}
+      - {fileID: 8300000, guid: 0dcbc3bc2dc82a846aae2432f0eed9e6, type: 3}
+      - {fileID: 8300000, guid: 467a42d3d169ffc44bc3c532d5c65c6b, type: 3}
+      - {fileID: 8300000, guid: ee30bbf1a39b1ac4ba1dcbdc77170403, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 2
+    hitBody:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: 68ef01bd997206140ae2d595c19aaff0, type: 3}
+      - {fileID: 8300000, guid: 1470f4696414a3b458826885c32db1c0, type: 3}
+      - {fileID: 8300000, guid: 521589ee0de3c154d9ddbf3588f1385a, type: 3}
+      - {fileID: 8300000, guid: 17aecb20c6bc82c4eb7888710f62ebd5, type: 3}
+      - {fileID: 8300000, guid: b40f8fa2d9542c84aaa3b01e6473bef8, type: 3}
+      - {fileID: 8300000, guid: d61ea079ec1b911458fc4689183978e4, type: 3}
+      - {fileID: 8300000, guid: 3a2c0b122662bae4383e264163e5d038, type: 3}
+      - {fileID: 8300000, guid: 31561e28cab96ea4ab33d21d73bdf2ed, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 68ef01bd997206140ae2d595c19aaff0, type: 3}
+      - {fileID: 8300000, guid: 1470f4696414a3b458826885c32db1c0, type: 3}
+      - {fileID: 8300000, guid: 521589ee0de3c154d9ddbf3588f1385a, type: 3}
+      - {fileID: 8300000, guid: 17aecb20c6bc82c4eb7888710f62ebd5, type: 3}
+      - {fileID: 8300000, guid: b40f8fa2d9542c84aaa3b01e6473bef8, type: 3}
+      - {fileID: 8300000, guid: d61ea079ec1b911458fc4689183978e4, type: 3}
+      - {fileID: 8300000, guid: 3a2c0b122662bae4383e264163e5d038, type: 3}
+      - {fileID: 8300000, guid: 31561e28cab96ea4ab33d21d73bdf2ed, type: 3}
+      volume: 0.65
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 2c5b427cb4cca88499e19ecab8c87a67, type: 3}
+    bleeds: 1
+  - unitId: Worker
+    faction: 0
+    armor: 1
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: d9266e643c62b3c4ca07c7442af51297, type: 3}
+      - {fileID: 8300000, guid: ee569a1be94cacc4c875d8c18abc68ac, type: 3}
+      - {fileID: 8300000, guid: 843612c1d02dc264192f0dcd26bfe7fc, type: 3}
+      - {fileID: 8300000, guid: 103127db201167b4fbc25fc73e7a1093, type: 3}
+      - {fileID: 8300000, guid: c783b0af36d67854ab7d3a5420f811e2, type: 3}
+      - {fileID: 8300000, guid: fa8c70af456fa004bb876f66669f3e1a, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2b6e94f1622b9d54185844c04c4af930, type: 3}
+      - {fileID: 8300000, guid: 84a4eed0946290d46ad61e2bb6137ef8, type: 3}
+      - {fileID: 8300000, guid: def469c0fd35f2045aa7f735b5fb8c7c, type: 3}
+      - {fileID: 8300000, guid: cd5489c1a6664a0498f0ac55d20a62b5, type: 3}
+      - {fileID: 8300000, guid: 4b07ea8a33fc2ea4194e67326cdb8e11, type: 3}
+      - {fileID: 8300000, guid: 151f82dc2d443a243905642a25a344f9, type: 3}
+      - {fileID: 8300000, guid: a8b9ef838e889144488c7d8dcdaef0f4, type: 3}
+      - {fileID: 8300000, guid: df836472e3ff86f4ead259e8515647fe, type: 3}
+      - {fileID: 8300000, guid: eb2150b9f53a1c84898a8257df512645, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses: []
+    bleeds: 1
+  - unitId: Sheep
+    faction: 0
+    armor: 0
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: 71ad9546294cf5845b26786dbd54313d, type: 3}
+      - {fileID: 8300000, guid: 146d1b555a84a3044a95e83bd212b2e7, type: 3}
+      - {fileID: 8300000, guid: 4f1af80582cc1f24e95b770c9b3c64ff, type: 3}
+      - {fileID: 8300000, guid: f72a31a61bcde2844a96f55dc922ed42, type: 3}
+      - {fileID: 8300000, guid: b404d5cbca25857489f3b2ed0379ed27, type: 3}
+      - {fileID: 8300000, guid: f5c60b67ff66a1643aeb40ee81377e7a, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames:
+      - {fileID: 1239358148, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -30255829, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 1118235019, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1578205213, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1727279702, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1200192821, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 706795611, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 675893682, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      fps: 18
+      size: 3
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses: []
+    bleeds: 1
+  - unitId: Archer
+    faction: 1
+    armor: 1
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: cd7fbfead9bfe784290dad74731f0908, type: 3}
+      - {fileID: 8300000, guid: 6e7d4491fa31fc84f8db10ed88cd5b0b, type: 3}
+      - {fileID: 8300000, guid: 8a424e523ecb16846a83a505c2d84c44, type: 3}
+      - {fileID: 8300000, guid: 03115deacd429ee42a0b307f5b2df314, type: 3}
+      - {fileID: 8300000, guid: db4213ff94c07584d9b3a3fd2a556caa, type: 3}
+      - {fileID: 8300000, guid: 5e798d6a2f5b1c0409ea664db43ba972, type: 3}
+      - {fileID: 8300000, guid: df2f4d27b7e0ec44391d5d79ea433a11, type: 3}
+      - {fileID: 8300000, guid: 4019822dd58616949bd1a4c44e745c60, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 4c266a8e1b55fed41a6bf919fd2c1dc0, type: 3}
+      - {fileID: 8300000, guid: fb98e4cbb3a30ec43abada47629923da, type: 3}
+      - {fileID: 8300000, guid: e1b7331eba3a1ca40a92063edb5ee239, type: 3}
+      - {fileID: 8300000, guid: 31d53b099a0727443bc8833449054ada, type: 3}
+      - {fileID: 8300000, guid: 9c8b536d126fa2b4aa681a7d92f6557a, type: 3}
+      - {fileID: 8300000, guid: 1218db8ed4f6bbc4a9858fbc9a178364, type: 3}
+      - {fileID: 8300000, guid: 3503a27411330e74ea06e506825053cb, type: 3}
+      - {fileID: 8300000, guid: edf76b9b675ea4448a5949a66f2dd69e, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 4
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 129c037bdbf531e41bcfe9ee58d489a0, type: 3}
+      - {fileID: 8300000, guid: 95c47577edbf00d4babc0b872666812d, type: 3}
+      - {fileID: 8300000, guid: f4f78dda5b6f4d34295f7265c4c9074a, type: 3}
+      - {fileID: 8300000, guid: b221df6d5789b7c499211b569e937c9e, type: 3}
+      - {fileID: 8300000, guid: 01380dfd26a165f478bb955c878aa98b, type: 3}
+      - {fileID: 8300000, guid: acddfd9f15709444db609034970dde22, type: 3}
+      - {fileID: 8300000, guid: 2ad1b2a9a1612c0468247b72e3036659, type: 3}
+      - {fileID: 8300000, guid: 527e8554c2f995e4a969aa73b58c930c, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 906826f6306809843a5df22751baa831, type: 3}
+      - {fileID: 8300000, guid: f49eb919f63677347b1dbc8d85e3697d, type: 3}
+      - {fileID: 8300000, guid: 40f7bba857134ea419a92ec1a14ff3a4, type: 3}
+      - {fileID: 8300000, guid: bf96e720179294d4093e98e3fe263536, type: 3}
+      - {fileID: 8300000, guid: aea57b3adcfe08d489822c001f5198c6, type: 3}
+      - {fileID: 8300000, guid: c328870cd59e5874ca6496bcdfe675a1, type: 3}
+      - {fileID: 8300000, guid: b8c3c77c2f402874ea63e9505e44c4a9, type: 3}
+      - {fileID: 8300000, guid: c11f2182b981607448b6ae1d8c679fc6, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 0f1f9596cf627ac4f86fd4fdcc9396e7, type: 3}
+      - {fileID: 8300000, guid: b5e02513fa51fe14f9dab43d713a3a2e, type: 3}
+      - {fileID: 8300000, guid: 9c422168de67b2b4b9bc7f9af2f16de4, type: 3}
+      - {fileID: 8300000, guid: b87ebf023d08293468484f39df6df7e5, type: 3}
+      - {fileID: 8300000, guid: 01edbe2fb0cdffd4eb1366a766cf35e7, type: 3}
+      - {fileID: 8300000, guid: 276c43386dba1934eb7cd343dbf72139, type: 3}
+      - {fileID: 8300000, guid: 6290182a5a2ea0b43b328505c782749d, type: 3}
+      - {fileID: 8300000, guid: e442caaeda130d9408848f4e4e98b046, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 1b24b0766d3dde44f8ae74d617fe75bc, type: 3}
+      - {fileID: 8300000, guid: 810071a6cb714834389eb9a6c3814f38, type: 3}
+      - {fileID: 8300000, guid: 66ec50c1b40b7534a8c166624e4b96ba, type: 3}
+      - {fileID: 8300000, guid: 0d70430de64bdad478ed6360478e1c21, type: 3}
+      - {fileID: 8300000, guid: 02b80a8c97be1094783ae6fbde3e9c8b, type: 3}
+      - {fileID: 8300000, guid: c0097a0f29aa6a145b65dec55cdc5c89, type: 3}
+      - {fileID: 8300000, guid: e03279b1ff9af9b428e85e66d162f05f, type: 3}
+      - {fileID: 8300000, guid: 1512114b9b4cd024ab987847020fd325, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: af2ee814ef2e9954c945655e2a4918f7, type: 3}
+      - {fileID: 8300000, guid: 5014994d7b9139f4b999032f8a9b71b7, type: 3}
+      - {fileID: 8300000, guid: cf1f564ea76a4194f98e1fe87041fd0d, type: 3}
+      - {fileID: 8300000, guid: 847ea3df901894745b54174e2aa9160b, type: 3}
+      - {fileID: 8300000, guid: d6289171e04732b47a4443957388c7c6, type: 3}
+      - {fileID: 8300000, guid: a463eec7bf8eb6a4e95472b268eb3612, type: 3}
+      - {fileID: 8300000, guid: 3117b91112ad2bd4387501a24d84ecd9, type: 3}
+      - {fileID: 8300000, guid: 3fff819a9f3e58b45b200fc30c2c89b6, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 859a4b2a7b0fe4c4f84c82b92d8ce1d4, type: 3}
+      - {fileID: 8300000, guid: bc9ee1db7f34ae24089ae50061f78d20, type: 3}
+      - {fileID: 8300000, guid: 15f45bd5f26be8948b431c41fd2d8ee5, type: 3}
+      - {fileID: 8300000, guid: cbd2e7b0fd1bfe649aeae6d1ef3ee3bb, type: 3}
+      - {fileID: 8300000, guid: a0787345f2dfdb24d98d189f0c0efbc2, type: 3}
+      - {fileID: 8300000, guid: 18985c3041cee944b975671550cc904a, type: 3}
+      - {fileID: 8300000, guid: 3ce62ce3405daae4bb4f0a9f3e69ad01, type: 3}
+      - {fileID: 8300000, guid: 7f20e593b099727438dbccda7eadcf4f, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2d4fd8a7855e3204799b8010a955cb7e, type: 3}
+      - {fileID: 8300000, guid: eef3b4217b81a2d49b3228d81adbc93a, type: 3}
+      - {fileID: 8300000, guid: df64193e446dd714f81b2597f46273bb, type: 3}
+      - {fileID: 8300000, guid: 748020c618fae9c4fbe5343c026d92c9, type: 3}
+      - {fileID: 8300000, guid: 86fd9e4ec932f104a9ed0f8ac8370b43, type: 3}
+      - {fileID: 8300000, guid: 4f7b2a3f49b1e6949ba9e62a69825148, type: 3}
+      - {fileID: 8300000, guid: 44c7473aa0c68be41bcbcc02a8fb5744, type: 3}
+      - {fileID: 8300000, guid: dc72c34c3c934ec4f955c94d3645adbe, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: 21300000, guid: 1809a409cd3db1948a2bbe52e324e5d1, type: 3}
+      fps: 12
+      size: 0.672
+      rotateToVelocity: 1
+      rotationOffset: -35
+      speed: 11
+      arc: 1.4
+      trailColor: {r: 1, g: 1, b: 1, a: 0.25}
+      trailWidth: 0.05
+      trailTime: 0.12
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 67f597b47f524f448891fab115e02a63, type: 3}
+    bleeds: 1
+  - unitId: Mage
+    faction: 1
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: e06129a50244fb14896a45e092380680, type: 3}
+      - {fileID: 8300000, guid: d4da521751a208849bf8f11c26c144a7, type: 3}
+      - {fileID: 8300000, guid: d775588d9c139c347a20c2d19b6ec738, type: 3}
+      - {fileID: 8300000, guid: 1434876dcf0e7f04bbd999f31bc4cd9c, type: 3}
+      - {fileID: 8300000, guid: a0c5cf6a5dc9a494886c6da3afed8558, type: 3}
+      - {fileID: 8300000, guid: 7de31b7242e80a7458c389366a15d243, type: 3}
+      - {fileID: 8300000, guid: 93f4529fc8978d24e9120acc4f33dd4f, type: 3}
+      - {fileID: 8300000, guid: bf666e7a93f3e4241b3e16b8733e1313, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 7ebfa4c9c1561c44a81f1c36156fecea, type: 3}
+      - {fileID: 8300000, guid: b669d0b5f3234bc4d85fdfc530c65425, type: 3}
+      - {fileID: 8300000, guid: e075d174db606d04a9fe5a335511d9a8, type: 3}
+      - {fileID: 8300000, guid: 2f19dac38cd844f43b1e524d20685e6b, type: 3}
+      - {fileID: 8300000, guid: e2d6673f89c874d43a669c86d32d34cf, type: 3}
+      - {fileID: 8300000, guid: faab7d55cba1f3a4fa12ba9f280fbc70, type: 3}
+      - {fileID: 8300000, guid: 6d445bd59dbdf61458af4c5fdd7a092d, type: 3}
+      - {fileID: 8300000, guid: cc153a8658fa44947a9980d8f1be2102, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 2549e21f23e5f844a9605c1dbd89b46f, type: 3}
+      - {fileID: 8300000, guid: 0ae68d2be57947347a0ef5628dc4877e, type: 3}
+      - {fileID: 8300000, guid: fc18f3bb7a08c6544959fa7cdad66caa, type: 3}
+      - {fileID: 8300000, guid: 8118055edd64f6e4bb07334bed97aed5, type: 3}
+      - {fileID: 8300000, guid: fa9a47ecc78dec2488015f2d1c26dfc7, type: 3}
+      - {fileID: 8300000, guid: 390459643547feb47a8e3fea86e6fa97, type: 3}
+      - {fileID: 8300000, guid: 6e6cd12f1b5ce984993f123f3f42f156, type: 3}
+      - {fileID: 8300000, guid: f145e179cc8cc7c41bee5fcf8d7dca21, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 2549e21f23e5f844a9605c1dbd89b46f, type: 3}
+      - {fileID: 8300000, guid: 0ae68d2be57947347a0ef5628dc4877e, type: 3}
+      - {fileID: 8300000, guid: fc18f3bb7a08c6544959fa7cdad66caa, type: 3}
+      - {fileID: 8300000, guid: 8118055edd64f6e4bb07334bed97aed5, type: 3}
+      - {fileID: 8300000, guid: fa9a47ecc78dec2488015f2d1c26dfc7, type: 3}
+      - {fileID: 8300000, guid: 390459643547feb47a8e3fea86e6fa97, type: 3}
+      - {fileID: 8300000, guid: 6e6cd12f1b5ce984993f123f3f42f156, type: 3}
+      - {fileID: 8300000, guid: f145e179cc8cc7c41bee5fcf8d7dca21, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 2549e21f23e5f844a9605c1dbd89b46f, type: 3}
+      - {fileID: 8300000, guid: 0ae68d2be57947347a0ef5628dc4877e, type: 3}
+      - {fileID: 8300000, guid: fc18f3bb7a08c6544959fa7cdad66caa, type: 3}
+      - {fileID: 8300000, guid: 8118055edd64f6e4bb07334bed97aed5, type: 3}
+      - {fileID: 8300000, guid: fa9a47ecc78dec2488015f2d1c26dfc7, type: 3}
+      - {fileID: 8300000, guid: 390459643547feb47a8e3fea86e6fa97, type: 3}
+      - {fileID: 8300000, guid: 6e6cd12f1b5ce984993f123f3f42f156, type: 3}
+      - {fileID: 8300000, guid: f145e179cc8cc7c41bee5fcf8d7dca21, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 2549e21f23e5f844a9605c1dbd89b46f, type: 3}
+      - {fileID: 8300000, guid: 0ae68d2be57947347a0ef5628dc4877e, type: 3}
+      - {fileID: 8300000, guid: fc18f3bb7a08c6544959fa7cdad66caa, type: 3}
+      - {fileID: 8300000, guid: 8118055edd64f6e4bb07334bed97aed5, type: 3}
+      - {fileID: 8300000, guid: fa9a47ecc78dec2488015f2d1c26dfc7, type: 3}
+      - {fileID: 8300000, guid: 390459643547feb47a8e3fea86e6fa97, type: 3}
+      - {fileID: 8300000, guid: 6e6cd12f1b5ce984993f123f3f42f156, type: 3}
+      - {fileID: 8300000, guid: f145e179cc8cc7c41bee5fcf8d7dca21, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: 6075c93aced27264e91dbeeab68bd740, type: 3}
+      - {fileID: 8300000, guid: c92c00b791488464ab251013d6124b73, type: 3}
+      - {fileID: 8300000, guid: 21aff736124e4694fb587073d6dffcc1, type: 3}
+      - {fileID: 8300000, guid: 6302b5704b591874aa67f2b8770086e9, type: 3}
+      - {fileID: 8300000, guid: 1d9f18040e07f354f9e3fb913a058a6f, type: 3}
+      - {fileID: 8300000, guid: 455dde6c4ddecfd4bb56e4596dac59f2, type: 3}
+      - {fileID: 8300000, guid: 8fce0b68021b35d449807ba835d3fdc4, type: 3}
+      - {fileID: 8300000, guid: 21785d5bb38a53a448e3075491b2a369, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 69e1452a8929b194aa05b16ff7e4a168, type: 3}
+      - {fileID: 8300000, guid: d9eaadee1858e7b4696366ef674e043d, type: 3}
+      - {fileID: 8300000, guid: e86cb8e7b8959c64aa60feeddebb5888, type: 3}
+      - {fileID: 8300000, guid: ff5d48e424243294aa529549ac46d8a6, type: 3}
+      - {fileID: 8300000, guid: 3cfc267a4015d7c41affa6da65068bcb, type: 3}
+      - {fileID: 8300000, guid: 8e4da5d641a2a404fa1bec6a3043da79, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2d04513448a94e24cbccdf92e8157e7f, type: 3}
+      - {fileID: 8300000, guid: 84c748a4521b3b1448d4075eefba6409, type: 3}
+      - {fileID: 8300000, guid: 2a71b72a17c6a7a42a7b40d9111d8864, type: 3}
+      - {fileID: 8300000, guid: 0507aec709e86de4ab733abdf2903563, type: 3}
+      - {fileID: 8300000, guid: 1f11e1d1b85860d48be801846ecd3ede, type: 3}
+      - {fileID: 8300000, guid: 129c4253c23c1e844b9f25673b6b6a91, type: 3}
+      - {fileID: 8300000, guid: dde615c6d402443459b80b5a28d8a955, type: 3}
+      - {fileID: 8300000, guid: bfa618296c014b349b7aa5089a82333f, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: 1158214822, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -2041979535, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1936943055, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1925562508, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1680330616, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -597633404, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -2025708918, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -497010106, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1656185313, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1474862494, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1357199277, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -646914190, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -1236219372, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -12341139, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: -250013006, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      - {fileID: 1692817024, guid: 9acf38a44b42c9a4fb9ad34885e7a5e4, type: 3}
+      fps: 24
+      size: 1.5
+      tint: {r: 0.6, g: 1, b: 0.7, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: -845050448, guid: 8f24025b8e62740408cdb8b79b7b019e, type: 3}
+      - {fileID: 1324561424, guid: 8f24025b8e62740408cdb8b79b7b019e, type: 3}
+      - {fileID: 1614001093, guid: 8f24025b8e62740408cdb8b79b7b019e, type: 3}
+      - {fileID: 1322473463, guid: 8f24025b8e62740408cdb8b79b7b019e, type: 3}
+      fps: 12
+      size: 0.6656
+      rotateToVelocity: 0
+      rotationOffset: 0
+      speed: 8
+      arc: 0.5
+      trailColor: {r: 0.5, g: 1, b: 0.6, a: 0.6}
+      trailWidth: 0.22
+      trailTime: 0.15
+      splashRadius: 0.9
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 500785f2f508223418465ef23ed7c28a, type: 3}
+    - {fileID: 21300000, guid: 31d06ed375a8b864c808fe249474a6ac, type: 3}
+    bleeds: 1
+  - unitId: Archmage
+    faction: 1
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: 29d98a5ef8e2b614c85d99177f4c5801, type: 3}
+      - {fileID: 8300000, guid: baacffe5cffcf7945920557dbdf6a063, type: 3}
+      - {fileID: 8300000, guid: 4702d56def38ba6499bef8419760b447, type: 3}
+      - {fileID: 8300000, guid: b66c90412037524489142da0ffd6d2ea, type: 3}
+      - {fileID: 8300000, guid: 01f9e25bb38d1c940850c83a8031c730, type: 3}
+      - {fileID: 8300000, guid: 3f6490c9d8379a24f93104343e19f5ca, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: bb66efe7fb7f1844ea2376ae549f0865, type: 3}
+      - {fileID: 8300000, guid: 0ec48f59138849b4e8503ca9de547e49, type: 3}
+      - {fileID: 8300000, guid: f00faf07879f6f445a7e61b20d174ee6, type: 3}
+      - {fileID: 8300000, guid: 27bfa2c1879c7f941a11b867d2176496, type: 3}
+      - {fileID: 8300000, guid: 29b978548d352884bb95c2d43892419a, type: 3}
+      - {fileID: 8300000, guid: 1a3ed260c87073a44864065efa46e348, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 4b94768798efed748b6a159f06efb949, type: 3}
+      - {fileID: 8300000, guid: c5e8f2aac556cd74eab70b4e29f6a879, type: 3}
+      - {fileID: 8300000, guid: 8956ea1e56f83af4686b2dc226ce2072, type: 3}
+      - {fileID: 8300000, guid: 24d1ba6bdb817764791c3d2802821093, type: 3}
+      - {fileID: 8300000, guid: 26ebdb672b2461046a4e8b12c37514d1, type: 3}
+      - {fileID: 8300000, guid: a74375f9a0f20ac4cbad72eaed5b1ace, type: 3}
+      - {fileID: 8300000, guid: 789280c8f4ee1464099230cdf4679b60, type: 3}
+      - {fileID: 8300000, guid: c72af4b516c2c774e8dc957946bf76a1, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 4b94768798efed748b6a159f06efb949, type: 3}
+      - {fileID: 8300000, guid: c5e8f2aac556cd74eab70b4e29f6a879, type: 3}
+      - {fileID: 8300000, guid: 8956ea1e56f83af4686b2dc226ce2072, type: 3}
+      - {fileID: 8300000, guid: 24d1ba6bdb817764791c3d2802821093, type: 3}
+      - {fileID: 8300000, guid: 26ebdb672b2461046a4e8b12c37514d1, type: 3}
+      - {fileID: 8300000, guid: a74375f9a0f20ac4cbad72eaed5b1ace, type: 3}
+      - {fileID: 8300000, guid: 789280c8f4ee1464099230cdf4679b60, type: 3}
+      - {fileID: 8300000, guid: c72af4b516c2c774e8dc957946bf76a1, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 4b94768798efed748b6a159f06efb949, type: 3}
+      - {fileID: 8300000, guid: c5e8f2aac556cd74eab70b4e29f6a879, type: 3}
+      - {fileID: 8300000, guid: 8956ea1e56f83af4686b2dc226ce2072, type: 3}
+      - {fileID: 8300000, guid: 24d1ba6bdb817764791c3d2802821093, type: 3}
+      - {fileID: 8300000, guid: 26ebdb672b2461046a4e8b12c37514d1, type: 3}
+      - {fileID: 8300000, guid: a74375f9a0f20ac4cbad72eaed5b1ace, type: 3}
+      - {fileID: 8300000, guid: 789280c8f4ee1464099230cdf4679b60, type: 3}
+      - {fileID: 8300000, guid: c72af4b516c2c774e8dc957946bf76a1, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 4b94768798efed748b6a159f06efb949, type: 3}
+      - {fileID: 8300000, guid: c5e8f2aac556cd74eab70b4e29f6a879, type: 3}
+      - {fileID: 8300000, guid: 8956ea1e56f83af4686b2dc226ce2072, type: 3}
+      - {fileID: 8300000, guid: 24d1ba6bdb817764791c3d2802821093, type: 3}
+      - {fileID: 8300000, guid: 26ebdb672b2461046a4e8b12c37514d1, type: 3}
+      - {fileID: 8300000, guid: a74375f9a0f20ac4cbad72eaed5b1ace, type: 3}
+      - {fileID: 8300000, guid: 789280c8f4ee1464099230cdf4679b60, type: 3}
+      - {fileID: 8300000, guid: c72af4b516c2c774e8dc957946bf76a1, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: 9dc9f02ebd339664aac0d2557b8ff3d1, type: 3}
+      - {fileID: 8300000, guid: f338b5cc9d97b9c4eb2c0787e96719ea, type: 3}
+      - {fileID: 8300000, guid: 536130f644b31364dbddea6de8afa76c, type: 3}
+      - {fileID: 8300000, guid: 9db94a2867936e54cabb385f14116f08, type: 3}
+      - {fileID: 8300000, guid: bc9c114fefe15d24f9cd0a93df661611, type: 3}
+      - {fileID: 8300000, guid: 1872fe6e9c3312145a9d667f9e785744, type: 3}
+      - {fileID: 8300000, guid: 0908b87ea64299f478d313a01c55e184, type: 3}
+      - {fileID: 8300000, guid: ea04f3a77df71fe4f941b9b80adbda4a, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: d1f6b50c762be2a4195b78908469d593, type: 3}
+      - {fileID: 8300000, guid: 9fc548633b9fd814088a4ca4071e8e08, type: 3}
+      - {fileID: 8300000, guid: 4324b75fd89640b4db3e4d3379995016, type: 3}
+      - {fileID: 8300000, guid: 12953f0c14347c94cbdbdb9a688539e2, type: 3}
+      volume: 0.75
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: fe635bea12a038347aeac2015060c9e8, type: 3}
+      - {fileID: 8300000, guid: e2d91b9525d4f334ca45e91e0b03d472, type: 3}
+      - {fileID: 8300000, guid: 71aea97ad277a614f87d74d2596b6157, type: 3}
+      - {fileID: 8300000, guid: 4714eb3abaab23e4aa57387f64fb08cd, type: 3}
+      - {fileID: 8300000, guid: 2954c6d89bfd92d4ca130cd9e3b13d19, type: 3}
+      - {fileID: 8300000, guid: 1710b5c5f104f9e4bbf9562fd0aefce9, type: 3}
+      - {fileID: 8300000, guid: 5c4c8e6f7ce9ab54e91a84e9854d0844, type: 3}
+      - {fileID: 8300000, guid: fe9a3834b16c4f144b675bcd213461c1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: -881149450, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -221645546, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -653418134, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -1852356774, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -664811480, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 2020233077, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 614161323, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -677698924, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 2121934624, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 220393831, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -982446284, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 121161910, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: -1804719547, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 656325015, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 1842569475, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      - {fileID: 121139208, guid: cc4d29d6929962744b56dc37702eed34, type: 3}
+      fps: 24
+      size: 2.2
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames:
+      - {fileID: 2043747039, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1567096457, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 510894571, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -1271168192, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1591127845, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 586140699, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -690758591, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1629857499, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 1142896575, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -893044718, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -901857959, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -97890874, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -1381912390, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -642860229, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: -165093349, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      - {fileID: 2026922883, guid: 3253638da01b64e48a502775128bf122, type: 3}
+      fps: 24
+      size: 2.4
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames:
+      - {fileID: 1137817948, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1676741431, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 954532463, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1063440163, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1197350209, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -915102740, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1913171644, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 307948607, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -2096186610, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1624936366, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -1500076466, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -937164090, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -112538587, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: -915161475, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1751123857, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      - {fileID: 1127093246, guid: 911dc3d915a2c33459465864ca9d02c9, type: 3}
+      fps: 24
+      size: 1
+      rotateToVelocity: 1
+      rotationOffset: 90
+      speed: 7
+      arc: 0.8
+      trailColor: {r: 1, g: 0.55, b: 0.15, a: 0.7}
+      trailWidth: 0.3
+      trailTime: 0.2
+      splashRadius: 1.4
+      splashDamage: 0.6
+    corpses: []
+    bleeds: 1
+  - unitId: Knight
+    faction: 1
+    armor: 2
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 37abfa141aaada64686e195e540643c0, type: 3}
+      - {fileID: 8300000, guid: 3456adf8e3e87904bb72f6996be85c1f, type: 3}
+      - {fileID: 8300000, guid: 03429663f8a73e742b9e2e06716b5166, type: 3}
+      - {fileID: 8300000, guid: 0c7293b7651eacb4cbee5869d784f01f, type: 3}
+      - {fileID: 8300000, guid: e55f9789b3d67d64593a365e34116658, type: 3}
+      - {fileID: 8300000, guid: 72048df2ca81e4946bbe44fb57c46ac1, type: 3}
+      - {fileID: 8300000, guid: aa2e020d4a1e9af4d81a1296d0176813, type: 3}
+      - {fileID: 8300000, guid: 961d7d0e37f0b5f45902e151b3fa18df, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 018969a7585a65941b5e032021914ab0, type: 3}
+      - {fileID: 8300000, guid: cbfc14817dc6d714784073d3561cfee1, type: 3}
+      - {fileID: 8300000, guid: d1ce6012aed221843b5d796a2fe1b0eb, type: 3}
+      - {fileID: 8300000, guid: 3291cce0c628e04439d2d6bf2d8bea71, type: 3}
+      - {fileID: 8300000, guid: 7eb2c0e4697b8784bad6531235d2bd0b, type: 3}
+      - {fileID: 8300000, guid: 651d60c47d8cc2c4eb2d2f7d56ad1ce0, type: 3}
+      - {fileID: 8300000, guid: 04f354f4796ca2b4ea27b52d94f5f16e, type: 3}
+      - {fileID: 8300000, guid: d097a816655b665428931d8e5edc2afc, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: fd3c9a359ce429f47ab57947d3819c4b, type: 3}
+      - {fileID: 8300000, guid: 07ff5699fd98acf4da3c76349eb44ed0, type: 3}
+      - {fileID: 8300000, guid: 546fb5589cd105d40a02ed7cc5363f89, type: 3}
+      - {fileID: 8300000, guid: 56d3e11b124eb4e40bc4cc8bf07320e0, type: 3}
+      - {fileID: 8300000, guid: 7e4f36916d1aaed41864b4dbd46e105d, type: 3}
+      - {fileID: 8300000, guid: 18fdebff9d8f0604cab6d0b376f5579d, type: 3}
+      - {fileID: 8300000, guid: bdfa7a56dec5e7145bd86ea5d8b5a308, type: 3}
+      - {fileID: 8300000, guid: b688ab2466406e2429365a1782c3c3f7, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: fd3c9a359ce429f47ab57947d3819c4b, type: 3}
+      - {fileID: 8300000, guid: 07ff5699fd98acf4da3c76349eb44ed0, type: 3}
+      - {fileID: 8300000, guid: 546fb5589cd105d40a02ed7cc5363f89, type: 3}
+      - {fileID: 8300000, guid: 56d3e11b124eb4e40bc4cc8bf07320e0, type: 3}
+      - {fileID: 8300000, guid: 7e4f36916d1aaed41864b4dbd46e105d, type: 3}
+      - {fileID: 8300000, guid: 18fdebff9d8f0604cab6d0b376f5579d, type: 3}
+      - {fileID: 8300000, guid: bdfa7a56dec5e7145bd86ea5d8b5a308, type: 3}
+      - {fileID: 8300000, guid: b688ab2466406e2429365a1782c3c3f7, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: b7ddf8a43ecb0dc4692428512132e5f4, type: 3}
+      - {fileID: 8300000, guid: 720e58e689b5bf146b1c61ae9dd5912e, type: 3}
+      - {fileID: 8300000, guid: 8188cb73f9b06e641a7c642fc2ae28cd, type: 3}
+      - {fileID: 8300000, guid: ff99fa8a867ad3341879983bcfb77dad, type: 3}
+      - {fileID: 8300000, guid: 7c8cf56a892c46b42a7eabd41490f620, type: 3}
+      - {fileID: 8300000, guid: 2405a466dc5a01541b0c479421c2b142, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: f2bf63135f0d50e4e8cf2b6d9d126527, type: 3}
+      - {fileID: 8300000, guid: b8b86fe4e3fd7fa499c765030da379bd, type: 3}
+      - {fileID: 8300000, guid: 695d86fd47373f14e945f46c2298d299, type: 3}
+      - {fileID: 8300000, guid: 369248a47d11c784d91312ddacb6e274, type: 3}
+      - {fileID: 8300000, guid: 70efcaec92bac3a4db33a75ad4ff5a7f, type: 3}
+      - {fileID: 8300000, guid: 6771536f199f4af4d90a66e75145b15c, type: 3}
+      - {fileID: 8300000, guid: d05b867f8bb68194eb9fb275129fb2a6, type: 3}
+      - {fileID: 8300000, guid: 53f3235eb55c22b449af38a6fa959375, type: 3}
+      - {fileID: 8300000, guid: d253959119efe794d8158c34704fb829, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 4d5893290872b9242870499ce230570e, type: 3}
+    - {fileID: 21300000, guid: 8f6056530c6da4b429c6aea90384fbe1, type: 3}
+    - {fileID: 21300000, guid: 76b14976dbf6e23498a8bfda3e883d0f, type: 3}
+    bleeds: 1
+  - unitId: Paladin
+    faction: 1
+    armor: 2
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: a05cd6da5d0debb43898407ee213b686, type: 3}
+      - {fileID: 8300000, guid: 9fe7a7ca9e870ea4284decc1d8e8ca70, type: 3}
+      - {fileID: 8300000, guid: 967d7c7afd87a1e46840b3fbcf3a728f, type: 3}
+      - {fileID: 8300000, guid: 0a06e8ecd86ed4a438fe2eaff1348607, type: 3}
+      - {fileID: 8300000, guid: a533ce2e068fb4247b3874e4baffe843, type: 3}
+      - {fileID: 8300000, guid: d69dea60f65a2214dbf77416b4195666, type: 3}
+      - {fileID: 8300000, guid: 0e59fa784e33a7d439d6353aabbf2bc3, type: 3}
+      - {fileID: 8300000, guid: 2ad08ce8a7a2d30439aed08a662a0367, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: b161b67a5ca912e4096fd0c319946bbd, type: 3}
+      - {fileID: 8300000, guid: 4f186de76e64873448dcab50bd4459c0, type: 3}
+      - {fileID: 8300000, guid: 6f45a81814c76b4488b69dca4e8f8dcd, type: 3}
+      - {fileID: 8300000, guid: 8064b5cd54ca39646a90427cdfdb06d7, type: 3}
+      - {fileID: 8300000, guid: 316918a97de80c4478ec4a9709f9bdc2, type: 3}
+      - {fileID: 8300000, guid: fab9860a8c16ea843b5cb11875da573a, type: 3}
+      - {fileID: 8300000, guid: a89aeac49d927624fa94953397f3c9e9, type: 3}
+      - {fileID: 8300000, guid: 293b4e1840ce7664aa24e2b0870de459, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 005bfed44e132ee4499eb5ec25737f6e, type: 3}
+      - {fileID: 8300000, guid: 94f323f1e874c5e47b26c08320a3f2d4, type: 3}
+      - {fileID: 8300000, guid: a8c7c059cbe525249834a0ebca742475, type: 3}
+      - {fileID: 8300000, guid: cf1c662290bb15e4a8652d1006dbbd16, type: 3}
+      - {fileID: 8300000, guid: a91a7a9459f67c6419ad2625e0b9bc47, type: 3}
+      - {fileID: 8300000, guid: 3d67ab30188879f4cb398f92b2e0e668, type: 3}
+      - {fileID: 8300000, guid: dd5713b396325e9478a035b3c9913198, type: 3}
+      - {fileID: 8300000, guid: 98eaffc3578dc794995cdc2d6b2e91e1, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 005bfed44e132ee4499eb5ec25737f6e, type: 3}
+      - {fileID: 8300000, guid: 94f323f1e874c5e47b26c08320a3f2d4, type: 3}
+      - {fileID: 8300000, guid: a8c7c059cbe525249834a0ebca742475, type: 3}
+      - {fileID: 8300000, guid: cf1c662290bb15e4a8652d1006dbbd16, type: 3}
+      - {fileID: 8300000, guid: a91a7a9459f67c6419ad2625e0b9bc47, type: 3}
+      - {fileID: 8300000, guid: 3d67ab30188879f4cb398f92b2e0e668, type: 3}
+      - {fileID: 8300000, guid: dd5713b396325e9478a035b3c9913198, type: 3}
+      - {fileID: 8300000, guid: 98eaffc3578dc794995cdc2d6b2e91e1, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: 95673575583e43f49bc5b6782d69805f, type: 3}
+      - {fileID: 8300000, guid: fb20295a195d056469c74bcabcde662e, type: 3}
+      - {fileID: 8300000, guid: ccc2d2b641e3da9448c858fd786d64ea, type: 3}
+      - {fileID: 8300000, guid: f739171ef72f473439605c86fe6d6bce, type: 3}
+      - {fileID: 8300000, guid: edf60b968d5092349ae65260bd0332a3, type: 3}
+      - {fileID: 8300000, guid: 5c7e31b4f3d9ded4fb2879f25703571b, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: fda09c27df3c8ca40a88dd8c8df7b4f4, type: 3}
+      - {fileID: 8300000, guid: 838c72811e986c549b3317aa2005eb2b, type: 3}
+      - {fileID: 8300000, guid: a3d3ba0c59f64ad4bb038d86894d3ad4, type: 3}
+      - {fileID: 8300000, guid: ae637352cc514224e82b6ec879d805e7, type: 3}
+      - {fileID: 8300000, guid: 56b74bd7b9f57bb4a83fac4fe6d31080, type: 3}
+      - {fileID: 8300000, guid: 61e23df04572b0c41b306bbbc0bca615, type: 3}
+      - {fileID: 8300000, guid: 90ef93d9b6a5e264d9cef82e57bde61f, type: 3}
+      - {fileID: 8300000, guid: 59839dbbfb963b64d805c689368778be, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames:
+      - {fileID: 1313623978, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 41117249, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 1070762712, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 239095090, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: -1372054213, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      - {fileID: 1739454352, guid: 7c6beabe5c74ca147badf97af4d25748, type: 3}
+      fps: 14
+      size: 1.4
+      tint: {r: 0.6, g: 1, b: 0.75, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: e02eed1e272c011468bd0d23158899de, type: 3}
+    - {fileID: 21300000, guid: 47b6f97db6a99134c9274f9e86628a26, type: 3}
+    - {fileID: 21300000, guid: 527213033f6556e478ace7d2612c8eb8, type: 3}
+    bleeds: 1
+  - unitId: Cavalryman
+    faction: 1
+    armor: 3
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: d31adace39662f94ab0896d16896eef1, type: 3}
+      - {fileID: 8300000, guid: d38525d39517f5a42955f789bf02fc47, type: 3}
+      - {fileID: 8300000, guid: c1c31f088fefad94891bdda10efdae7c, type: 3}
+      - {fileID: 8300000, guid: 71e6301167ba6de499ba7bbef31585d8, type: 3}
+      - {fileID: 8300000, guid: b9cd8646641cfc1449f597ec9118abf6, type: 3}
+      - {fileID: 8300000, guid: 320e710bfbf7f85499635634f8833bf3, type: 3}
+      - {fileID: 8300000, guid: 865d4018b47fc064b9a62dc0a8c2476b, type: 3}
+      - {fileID: 8300000, guid: 8df47aee04e2b6e4aa4840a7c5a2f8fc, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 09d26a8bc093fb041b007db17fe104e2, type: 3}
+      - {fileID: 8300000, guid: 62e328cb84515f041a7c373ac3d9c7f9, type: 3}
+      - {fileID: 8300000, guid: 7a594747d9cb2624781a230dbf24a978, type: 3}
+      - {fileID: 8300000, guid: 07922e979a7ad304cb1203a648792a58, type: 3}
+      - {fileID: 8300000, guid: 6c5e33a00702ca342bb9fe1ce0a7165d, type: 3}
+      - {fileID: 8300000, guid: 78d293dbbc67cbd4e81b32cdde82be58, type: 3}
+      - {fileID: 8300000, guid: 36619e20574400642a26b2288b38ac69, type: 3}
+      - {fileID: 8300000, guid: 5afd434c267d1e64b800363e56fbc4bd, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 072b2de5991f51a438150f053d81f39a, type: 3}
+      - {fileID: 8300000, guid: 020d0908d865064429d2dca055aa5c03, type: 3}
+      - {fileID: 8300000, guid: b276ca17e43854e4b94551692a401a4b, type: 3}
+      - {fileID: 8300000, guid: ecaad7d1a780c5940a326f5afba19515, type: 3}
+      - {fileID: 8300000, guid: 4c44bb9cee70f9b4390cc5a604ecb2ad, type: 3}
+      - {fileID: 8300000, guid: 0f6da715b59d16040998a7fa4a11a34a, type: 3}
+      - {fileID: 8300000, guid: 02c43f3e315acbc4a98d4bc71c04138f, type: 3}
+      - {fileID: 8300000, guid: 41f0a5c1c71a69c4c908ba97a5a8f65b, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 072b2de5991f51a438150f053d81f39a, type: 3}
+      - {fileID: 8300000, guid: 020d0908d865064429d2dca055aa5c03, type: 3}
+      - {fileID: 8300000, guid: b276ca17e43854e4b94551692a401a4b, type: 3}
+      - {fileID: 8300000, guid: ecaad7d1a780c5940a326f5afba19515, type: 3}
+      - {fileID: 8300000, guid: 4c44bb9cee70f9b4390cc5a604ecb2ad, type: 3}
+      - {fileID: 8300000, guid: 0f6da715b59d16040998a7fa4a11a34a, type: 3}
+      - {fileID: 8300000, guid: 02c43f3e315acbc4a98d4bc71c04138f, type: 3}
+      - {fileID: 8300000, guid: 41f0a5c1c71a69c4c908ba97a5a8f65b, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: debb2fa561728ac44bea9445f351ffe7, type: 3}
+      - {fileID: 8300000, guid: 0fde5331d97df9f4b8f3aee6e217475a, type: 3}
+      - {fileID: 8300000, guid: 3f186995762d283459ade785335a2cb4, type: 3}
+      - {fileID: 8300000, guid: d8477879b6cc690468997ed355beec72, type: 3}
+      - {fileID: 8300000, guid: 62c85b3752ddd9d48a01be076770a75d, type: 3}
+      - {fileID: 8300000, guid: 64188403525be9941bceda607a722e35, type: 3}
+      - {fileID: 8300000, guid: b5dc059c43d2fbe41aa2c0a26be9ffae, type: 3}
+      - {fileID: 8300000, guid: 358be3aa71257a847a109aba12314494, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 929230d4c66b550448f4ba1da368fb39, type: 3}
+      - {fileID: 8300000, guid: 9bdff5e85879932478d2325f09e53ef1, type: 3}
+      - {fileID: 8300000, guid: ab861e0fe8ee78d4f99ad532d8b13114, type: 3}
+      - {fileID: 8300000, guid: 29675ce97fcc8544d80734caa3f015df, type: 3}
+      - {fileID: 8300000, guid: 7d006c95202b3e446b155bfa2957c7ac, type: 3}
+      - {fileID: 8300000, guid: 5289205447df3694dac7752613020771, type: 3}
+      volume: 0.65
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips:
+      - {fileID: 8300000, guid: 688afdfcea338074786831cf07a388cb, type: 3}
+      - {fileID: 8300000, guid: 0db4e5cbddf229744bb329576f87d81a, type: 3}
+      - {fileID: 8300000, guid: 07dd4d2d0e494f94191ea5f329db4c58, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 2
+    chargeHit:
+      clips:
+      - {fileID: 8300000, guid: e313eb822960bc5488f9946f59a15792, type: 3}
+      - {fileID: 8300000, guid: 9c1e0cb916136ca439f1919c9db11b52, type: 3}
+      - {fileID: 8300000, guid: 698642c515ab2d24fa12cbb9679c567e, type: 3}
+      - {fileID: 8300000, guid: f7183eacf16ab56468daafbcfac5ef00, type: 3}
+      - {fileID: 8300000, guid: 635da08514c8fc042bdd0aeaa904e207, type: 3}
+      - {fileID: 8300000, guid: f8c4685aaec01a7439457a5167e3de82, type: 3}
+      - {fileID: 8300000, guid: f637ffb4cb27c174abc35c72bc70f605, type: 3}
+      - {fileID: 8300000, guid: 604b747429482c749bef56dd1ef23f75, type: 3}
+      volume: 0.7
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: a00634b8800257b4ca5b8e2879964e6a, type: 3}
+      - {fileID: 8300000, guid: 9cdb86183de4e404a914068199bd430b, type: 3}
+      - {fileID: 8300000, guid: 6e59a14cb1f057a42a6445affd06a0a4, type: 3}
+      - {fileID: 8300000, guid: 3818695442643f445a9832b9ff159a22, type: 3}
+      - {fileID: 8300000, guid: e9f8cea22e95e664eafb43b067955b97, type: 3}
+      - {fileID: 8300000, guid: 72014b22663640446b92aec6a2a0c9c0, type: 3}
+      - {fileID: 8300000, guid: 27e675bc31c89624c924321e33923c28, type: 3}
+      - {fileID: 8300000, guid: e994c52c7ce51ff4395a4d82f7f123d0, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 75e3b0b5f4656fc4a9748c5c60ef557c, type: 3}
+    - {fileID: 21300000, guid: 6bc1d3b97b0ed5f48a65df654cfa1cf9, type: 3}
+    - {fileID: 21300000, guid: fa278d6d7b6396741b2afdf81dd643b2, type: 3}
+    bleeds: 1
+  - unitId: Peasant
+    faction: 1
+    armor: 1
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: f9022dfff385e80498e79279db493ec1, type: 3}
+      - {fileID: 8300000, guid: ebe7fc81877e9e54a9c11c3eb0ad8d63, type: 3}
+      - {fileID: 8300000, guid: 3b6ff709e46bb0842bfd287d2d7cbdf5, type: 3}
+      - {fileID: 8300000, guid: 878924d1b4c49234b818acd89ca1e6a5, type: 3}
+      - {fileID: 8300000, guid: 1f2489abdd3b8534094ae99e2b4f2efc, type: 3}
+      - {fileID: 8300000, guid: 34fd0fe32d094fa479b46f55b67e0b1b, type: 3}
+      - {fileID: 8300000, guid: 85823eef76ced014faae949037bbb788, type: 3}
+      - {fileID: 8300000, guid: a09ff5686c11bf44eb76245c3aba19e9, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: f9022dfff385e80498e79279db493ec1, type: 3}
+      - {fileID: 8300000, guid: ebe7fc81877e9e54a9c11c3eb0ad8d63, type: 3}
+      - {fileID: 8300000, guid: 3b6ff709e46bb0842bfd287d2d7cbdf5, type: 3}
+      - {fileID: 8300000, guid: 878924d1b4c49234b818acd89ca1e6a5, type: 3}
+      - {fileID: 8300000, guid: 1f2489abdd3b8534094ae99e2b4f2efc, type: 3}
+      - {fileID: 8300000, guid: 34fd0fe32d094fa479b46f55b67e0b1b, type: 3}
+      - {fileID: 8300000, guid: 85823eef76ced014faae949037bbb788, type: 3}
+      - {fileID: 8300000, guid: a09ff5686c11bf44eb76245c3aba19e9, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: ffb99c322481e664eb1d8774a5359ab0, type: 3}
+      - {fileID: 8300000, guid: 016db74fc93618145a1cf4438fa3688f, type: 3}
+      - {fileID: 8300000, guid: 39052fc33a2f9054fa2430a5ad42e8fb, type: 3}
+      - {fileID: 8300000, guid: ec931f8421dc8f64ba5bf7c935e2779e, type: 3}
+      - {fileID: 8300000, guid: f32e1acce462b58439e9fe038427db0b, type: 3}
+      - {fileID: 8300000, guid: 4dbdc1608d3b3ae429ac8a68d471f798, type: 3}
+      - {fileID: 8300000, guid: 5e04ec4091e8d1144b2471a333c6df3e, type: 3}
+      - {fileID: 8300000, guid: 1c2e61c69ecf143418d3ded973ab7f8b, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: f9022dfff385e80498e79279db493ec1, type: 3}
+      - {fileID: 8300000, guid: ebe7fc81877e9e54a9c11c3eb0ad8d63, type: 3}
+      - {fileID: 8300000, guid: 3b6ff709e46bb0842bfd287d2d7cbdf5, type: 3}
+      - {fileID: 8300000, guid: 878924d1b4c49234b818acd89ca1e6a5, type: 3}
+      - {fileID: 8300000, guid: 1f2489abdd3b8534094ae99e2b4f2efc, type: 3}
+      - {fileID: 8300000, guid: 34fd0fe32d094fa479b46f55b67e0b1b, type: 3}
+      - {fileID: 8300000, guid: 85823eef76ced014faae949037bbb788, type: 3}
+      - {fileID: 8300000, guid: a09ff5686c11bf44eb76245c3aba19e9, type: 3}
+      volume: 0.55
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: d9266e643c62b3c4ca07c7442af51297, type: 3}
+      - {fileID: 8300000, guid: ee569a1be94cacc4c875d8c18abc68ac, type: 3}
+      - {fileID: 8300000, guid: 843612c1d02dc264192f0dcd26bfe7fc, type: 3}
+      - {fileID: 8300000, guid: 103127db201167b4fbc25fc73e7a1093, type: 3}
+      - {fileID: 8300000, guid: c783b0af36d67854ab7d3a5420f811e2, type: 3}
+      - {fileID: 8300000, guid: fa8c70af456fa004bb876f66669f3e1a, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2b6e94f1622b9d54185844c04c4af930, type: 3}
+      - {fileID: 8300000, guid: 84a4eed0946290d46ad61e2bb6137ef8, type: 3}
+      - {fileID: 8300000, guid: def469c0fd35f2045aa7f735b5fb8c7c, type: 3}
+      - {fileID: 8300000, guid: cd5489c1a6664a0498f0ac55d20a62b5, type: 3}
+      - {fileID: 8300000, guid: 4b07ea8a33fc2ea4194e67326cdb8e11, type: 3}
+      - {fileID: 8300000, guid: 151f82dc2d443a243905642a25a344f9, type: 3}
+      - {fileID: 8300000, guid: a8b9ef838e889144488c7d8dcdaef0f4, type: 3}
+      - {fileID: 8300000, guid: df836472e3ff86f4ead259e8515647fe, type: 3}
+      - {fileID: 8300000, guid: eb2150b9f53a1c84898a8257df512645, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 892a240db61d8cd4c83a2ec449cda025, type: 3}
+    - {fileID: 21300000, guid: bc4f7e9abbe18a54db8ef82938019fd0, type: 3}
+    - {fileID: 21300000, guid: 0445b6aaa512bde46b0b408abe04c902, type: 3}
+    - {fileID: 21300000, guid: b1dd132a580a1f94e8e4f1395135ffc7, type: 3}
+    - {fileID: 21300000, guid: 776fd0d85925b214fa42fe355e2f8443, type: 3}
+    - {fileID: 21300000, guid: c0fca69e8a51cc74c85e705a4a465c81, type: 3}
+    bleeds: 1
+  - unitId: Wizard
+    faction: 1
+    armor: 0
+    attackStart:
+      clips:
+      - {fileID: 8300000, guid: 2514a563f2d421a4eb4c1c2c3037e4a4, type: 3}
+      - {fileID: 8300000, guid: 402b839d7a08ed243ac96f398ce44e8b, type: 3}
+      - {fileID: 8300000, guid: 507fb3973be671c48a23f35453c64868, type: 3}
+      - {fileID: 8300000, guid: 0634645fcaa0ff54fb0e2fc876dff95b, type: 3}
+      volume: 0.4
+      pitchJitter: 0.06
+      maxVoices: 2
+    attackRelease:
+      clips:
+      - {fileID: 8300000, guid: 8e72c396f43122f4faf707a0e83174fe, type: 3}
+      - {fileID: 8300000, guid: 0dcbc3bc2dc82a846aae2432f0eed9e6, type: 3}
+      - {fileID: 8300000, guid: 467a42d3d169ffc44bc3c532d5c65c6b, type: 3}
+      - {fileID: 8300000, guid: ee30bbf1a39b1ac4ba1dcbdc77170403, type: 3}
+      volume: 0.45
+      pitchJitter: 0.06
+      maxVoices: 2
+    hitBody:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips:
+      - {fileID: 8300000, guid: 6075c93aced27264e91dbeeab68bd740, type: 3}
+      - {fileID: 8300000, guid: c92c00b791488464ab251013d6124b73, type: 3}
+      - {fileID: 8300000, guid: 21aff736124e4694fb587073d6dffcc1, type: 3}
+      - {fileID: 8300000, guid: 6302b5704b591874aa67f2b8770086e9, type: 3}
+      - {fileID: 8300000, guid: 1d9f18040e07f354f9e3fb913a058a6f, type: 3}
+      - {fileID: 8300000, guid: 455dde6c4ddecfd4bb56e4596dac59f2, type: 3}
+      - {fileID: 8300000, guid: 8fce0b68021b35d449807ba835d3fdc4, type: 3}
+      - {fileID: 8300000, guid: 21785d5bb38a53a448e3075491b2a369, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 2
+    death:
+      clips:
+      - {fileID: 8300000, guid: 69e1452a8929b194aa05b16ff7e4a168, type: 3}
+      - {fileID: 8300000, guid: d9eaadee1858e7b4696366ef674e043d, type: 3}
+      - {fileID: 8300000, guid: e86cb8e7b8959c64aa60feeddebb5888, type: 3}
+      - {fileID: 8300000, guid: ff5d48e424243294aa529549ac46d8a6, type: 3}
+      - {fileID: 8300000, guid: 3cfc267a4015d7c41affa6da65068bcb, type: 3}
+      - {fileID: 8300000, guid: 8e4da5d641a2a404fa1bec6a3043da79, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses:
+    - {fileID: 21300000, guid: 690094e994b230142a7e237bcd20b13d, type: 3}
+    bleeds: 1
+  - unitId: Worker
+    faction: 1
+    armor: 1
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips:
+      - {fileID: 8300000, guid: 7befad76c8c53cb4695cde407162315f, type: 3}
+      - {fileID: 8300000, guid: cc1bc124c1cce8b4ea87a20faa9e28a6, type: 3}
+      - {fileID: 8300000, guid: 2defefd8a96857a4980c13fb55ced13f, type: 3}
+      - {fileID: 8300000, guid: 9398e6f50b297d34da56ab2d88c721ca, type: 3}
+      - {fileID: 8300000, guid: d1422270b964f024ebf21ab55a0e490a, type: 3}
+      - {fileID: 8300000, guid: fe13a2dff458c9b48bfc31ab070511ca, type: 3}
+      - {fileID: 8300000, guid: 69ba136fe76ee334485a1d6298ae4eda, type: 3}
+      - {fileID: 8300000, guid: d8d841d6b159d4645830b193b642bb58, type: 3}
+      - {fileID: 8300000, guid: d936e349f1f30ef4aafbdbb6699269b1, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: d9266e643c62b3c4ca07c7442af51297, type: 3}
+      - {fileID: 8300000, guid: ee569a1be94cacc4c875d8c18abc68ac, type: 3}
+      - {fileID: 8300000, guid: 843612c1d02dc264192f0dcd26bfe7fc, type: 3}
+      - {fileID: 8300000, guid: 103127db201167b4fbc25fc73e7a1093, type: 3}
+      - {fileID: 8300000, guid: c783b0af36d67854ab7d3a5420f811e2, type: 3}
+      - {fileID: 8300000, guid: fa8c70af456fa004bb876f66669f3e1a, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips:
+      - {fileID: 8300000, guid: 2b6e94f1622b9d54185844c04c4af930, type: 3}
+      - {fileID: 8300000, guid: 84a4eed0946290d46ad61e2bb6137ef8, type: 3}
+      - {fileID: 8300000, guid: def469c0fd35f2045aa7f735b5fb8c7c, type: 3}
+      - {fileID: 8300000, guid: cd5489c1a6664a0498f0ac55d20a62b5, type: 3}
+      - {fileID: 8300000, guid: 4b07ea8a33fc2ea4194e67326cdb8e11, type: 3}
+      - {fileID: 8300000, guid: 151f82dc2d443a243905642a25a344f9, type: 3}
+      - {fileID: 8300000, guid: a8b9ef838e889144488c7d8dcdaef0f4, type: 3}
+      - {fileID: 8300000, guid: df836472e3ff86f4ead259e8515647fe, type: 3}
+      - {fileID: 8300000, guid: eb2150b9f53a1c84898a8257df512645, type: 3}
+      volume: 0.5
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses: []
+    bleeds: 1
+  - unitId: Sheep
+    faction: 1
+    armor: 0
+    attackStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    attackRelease:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitBody:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitLeather:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMetal:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitMounted:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    pain:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    death:
+      clips:
+      - {fileID: 8300000, guid: 71ad9546294cf5845b26786dbd54313d, type: 3}
+      - {fileID: 8300000, guid: 146d1b555a84a3044a95e83bd212b2e7, type: 3}
+      - {fileID: 8300000, guid: 4f1af80582cc1f24e95b770c9b3c64ff, type: 3}
+      - {fileID: 8300000, guid: f72a31a61bcde2844a96f55dc922ed42, type: 3}
+      - {fileID: 8300000, guid: b404d5cbca25857489f3b2ed0379ed27, type: 3}
+      - {fileID: 8300000, guid: f5c60b67ff66a1643aeb40ee81377e7a, type: 3}
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeStart:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    chargeHit:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    hitWall:
+      clips: []
+      volume: 0.6
+      pitchJitter: 0.06
+      maxVoices: 3
+    impactFx:
+      frames: []
+      fps: 24
+      size: 1
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    deathFx:
+      frames:
+      - {fileID: 1239358148, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -30255829, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 1118235019, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1578205213, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1727279702, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: -1200192821, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 706795611, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      - {fileID: 675893682, guid: 24901d5015e4bda42bf67b048e6d091c, type: 3}
+      fps: 18
+      size: 3
+      tint: {r: 1, g: 1, b: 1, a: 1}
+      offset: {x: 0, y: 0}
+      randomRotation: 0
+      randomFlip: 1
+    projectile:
+      frames: []
+      fps: 12
+      size: 0.6
+      rotateToVelocity: 1
+      rotationOffset: 0
+      speed: 9
+      arc: 1
+      trailColor: {r: 1, g: 1, b: 1, a: 0}
+      trailWidth: 0.15
+      trailTime: 0.15
+      splashRadius: 0
+      splashDamage: 0.5
+    corpses: []
+    bleeds: 1
+  hitSparks:
+  - {fileID: 21300000, guid: 853c63cd1b47d99488f016502de5d059, type: 3}
+  - {fileID: 21300000, guid: 12a8c71de7a3ca345a0f90002a13db11, type: 3}
+  - {fileID: 21300000, guid: b4ef6d83a7c821d4aa7061f37ee915fd, type: 3}
+  - {fileID: 21300000, guid: 7ac107cdfbe6b6e4a83a9aac836b4ba2, type: 3}
+  - {fileID: 21300000, guid: 2c821df1ac18d94499e6295c57392ba9, type: 3}
+  - {fileID: 21300000, guid: 486682d65fd83d04faeb21087eab65f2, type: 3}
+  - {fileID: 21300000, guid: 8bc260caee3988448ac44d3829deeafb, type: 3}
+  - {fileID: 21300000, guid: 69dc9c3141d45c44eac00391376aa9c0, type: 3}
+  - {fileID: 21300000, guid: a59bebebe20458049981a5d9ff30d874, type: 3}
+  - {fileID: 21300000, guid: adbc393041d18964dbffd61190246a31, type: 3}
+  - {fileID: 21300000, guid: b6c81eda092beec48b88fe673c7970d9, type: 3}
+  hitSparkSize: 0.96000004
+  bloodSmall:
+  - {fileID: 21300000, guid: 86b864144d6377445a8772db7422e8dd, type: 3}
+  - {fileID: 21300000, guid: 9e3b861e82abb5c40b287da0f8890677, type: 3}
+  - {fileID: 21300000, guid: f76d6089856c7a2459c800f242b4369b, type: 3}
+  - {fileID: 21300000, guid: 7a2a352c46e52ad4db43095cb702a9d8, type: 3}
+  - {fileID: 21300000, guid: 80c749a6a99151747ba677771d4875f8, type: 3}
+  - {fileID: 21300000, guid: fe4900fc01a8b254198fbc60365b5de4, type: 3}
+  bloodBig:
+  - {fileID: 21300000, guid: e72277d61f247054796d7b85752d11bb, type: 3}
+  - {fileID: 21300000, guid: 17a387035d1ba484bbb236502e5c7afb, type: 3}
+  - {fileID: 21300000, guid: c89d41d0eb8605c4bb287c9dc68594ee, type: 3}
+  - {fileID: 21300000, guid: aa617f87dbaa6294cb07763e315caf92, type: 3}
+  - {fileID: 21300000, guid: c0bfbe0114cce4842b0645e631042d83, type: 3}
+  - {fileID: 21300000, guid: ec6b9d5e40ce02347a81b03362c5d01b, type: 3}
+  - {fileID: 21300000, guid: bd7fa276294be304d96dfa1fab79bd79, type: 3}
+  bodyParts:
+  - {fileID: 21300000, guid: 4cc1ddb1b7d008d40b2301902c3e2dc7, type: 3}
+  - {fileID: 21300000, guid: a1e05281d83962343aaf8ffd4b3e5a8b, type: 3}
+  - {fileID: 21300000, guid: 17b1e72c6f79bd643b51075e66b0bef0, type: 3}
+  - {fileID: 21300000, guid: 9860cc010dc238245aae026ea686743f, type: 3}
+  - {fileID: 21300000, guid: b72bf89a86e700247991115aa7eac8ef, type: 3}
+  - {fileID: 21300000, guid: 986f1894a3c02b14e84c7ad16ee61b8d, type: 3}
+  aliveBlood: {r: 0.55, g: 0.07, b: 0.06, a: 1}
+  undeadBlood: {r: 0.25, g: 0.45, b: 0.3, a: 1}
+  healFx:
+    frames:
+    - {fileID: -1043160077, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: -693808758, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: -1101826853, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: 583723309, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: 675221547, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: 1977083972, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: 27599611, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    - {fileID: -1221136328, guid: 861f37f293d20dc4eb60fa65ff0340fe, type: 3}
+    fps: 12
+    size: 1.6
+    tint: {r: 1, g: 0.95, b: 0.6, a: 0.95}
+    offset: {x: 0, y: 0.5}
+    randomRotation: 0
+    randomFlip: 1
+  chargeDust:
+    frames:
+    - {fileID: -2047890006, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -62433002, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 1032329337, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 201802296, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 549482201, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 1883094753, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -1988696508, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -267125659, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 1686291362, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 210979898, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -1472465820, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 1683849225, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -1613200222, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 53955316, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: 1983306255, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    - {fileID: -1399064244, guid: d0fcf168466ff4b49b6f887a26f3b084, type: 3}
+    fps: 24
+    size: 1.6
+    tint: {r: 0.85, g: 0.78, b: 0.65, a: 0.8}
+    offset: {x: 0, y: 0.3}
+    randomRotation: 0
+    randomFlip: 1
+  corpseSize: 1.1
+  corpseLifetime: 30
+  bloodDecalLifetime: 20
+  battleStart:
+    clips:
+    - {fileID: 8300000, guid: 270ddb237174bd448a4f5c3b00935655, type: 3}
+    volume: 0.7
+    pitchJitter: 0.06
+    maxVoices: 1
+  battleCharge:
+    clips:
+    - {fileID: 8300000, guid: f3a4881b4c8a97b41b9eebf59d9eb7de, type: 3}
+    - {fileID: 8300000, guid: edcc96b3738323a49a8cd04db770e4b8, type: 3}
+    - {fileID: 8300000, guid: befe9dbbe52acee4290cf9a281993ce6, type: 3}
+    - {fileID: 8300000, guid: e9e9e045db04d2e49878e1de9739d27f, type: 3}
+    - {fileID: 8300000, guid: 10060b2ec0d3df74fa9b793860f66089, type: 3}
+    - {fileID: 8300000, guid: 86d4cbe1b05d96143a1738f416e7d5e9, type: 3}
+    volume: 0.7
+    pitchJitter: 0.06
+    maxVoices: 1
+  victory:
+    clips:
+    - {fileID: 8300000, guid: ea730f28ff72b8940b13648b43444186, type: 3}
+    volume: 0.8
+    pitchJitter: 0.06
+    maxVoices: 1
+  defeat:
+    clips:
+    - {fileID: 8300000, guid: e03a61a507ef93c4a8a7002d33c4eda5, type: 3}
+    volume: 0.8
+    pitchJitter: 0.06
+    maxVoices: 1
+  music: {fileID: 8300000, guid: 24aca1c2ccd3aa54fba34ef09cdc2d3c, type: 3}
+  musicVolume: 0.3
+  ambienceSpring:
+  - {fileID: 8300000, guid: 4e2268db293ba0c4db900b7e867b90a7, type: 3}
+  - {fileID: 8300000, guid: 8742c84e61e82ca40856059b8b2bb753, type: 3}
+  - {fileID: 8300000, guid: 06da5afa12083a741be07640a2a12014, type: 3}
+  - {fileID: 8300000, guid: 7c12afc193c39f84bba2ce32028907e4, type: 3}
+  ambienceAutumn:
+  - {fileID: 8300000, guid: 5361e2adef1cb6a4f953cadf5ffe4272, type: 3}
+  - {fileID: 8300000, guid: cf7bf40105455124c850c67e70d8394d, type: 3}
+  - {fileID: 8300000, guid: 6fc681fa1ff4a03499d13445eda96930, type: 3}
+  - {fileID: 8300000, guid: 94260ab6b303caa47b9995ebb8247370, type: 3}
+  ambienceWinter:
+  - {fileID: 8300000, guid: a4567408af31f1244b4cb6155497c74d, type: 3}
+  - {fileID: 8300000, guid: 36f195c18d4d22940871969b806370b3, type: 3}
+  - {fileID: 8300000, guid: 7ee9aa4103a21fa4f9be98f1716d10b0, type: 3}
+  - {fileID: 8300000, guid: bb51e6fd51c4e28469cd45fa5633972a, type: 3}
+  ambienceVolume: 0.4
+  menuMusic: {fileID: 8300000, guid: 10440ee9bb7d4ee418f50d975726245b, type: 3}
+  uiClick:
+    clips:
+    - {fileID: 8300000, guid: 45146dcfbae17f54fa9282bd3a44b8ed, type: 3}
+    volume: 0.5
+    pitchJitter: 0.06
+    maxVoices: 2
+  uiHover:
+    clips:
+    - {fileID: 8300000, guid: eee0a0c3d33fb78489bf449261c12d50, type: 3}
+    volume: 0.25
+    pitchJitter: 0.06
+    maxVoices: 1
+  buildSet:
+    clips:
+    - {fileID: 8300000, guid: 768765e23f12ea144b290852a4a461be, type: 3}
+    - {fileID: 8300000, guid: a1e33183b83c744418a19b9dd0290dd7, type: 3}
+    - {fileID: 8300000, guid: be3328c73a8b41f48b0e6c67b4fd4f5f, type: 3}
+    - {fileID: 8300000, guid: 552236bd17bb4b94aaf45d5de82d43ee, type: 3}
+    - {fileID: 8300000, guid: b7c6cacc3ca827e4b8c68ed9f8279e4a, type: 3}
+    - {fileID: 8300000, guid: edb30a0b212b9684d999dc4bb074195a, type: 3}
+    volume: 0.6
+    pitchJitter: 0.06
+    maxVoices: 2
+  buildUpgrade:
+    clips:
+    - {fileID: 8300000, guid: 96a801caf4ea99143a916fe6c0f704e5, type: 3}
+    - {fileID: 8300000, guid: 161108560e717e840b4cf496956acb09, type: 3}
+    - {fileID: 8300000, guid: 443f5e89f3867aa4fa7021a9f9758cbd, type: 3}
+    - {fileID: 8300000, guid: 7a2a9ef8c5510f44e9f88488c2744340, type: 3}
+    - {fileID: 8300000, guid: e1e03b6f45b3c4546823b71b62e396da, type: 3}
+    - {fileID: 8300000, guid: 54df62072fb56c04685b200bbbf14568, type: 3}
+    - {fileID: 8300000, guid: 923af5469e821c748a8adf05e190d1aa, type: 3}
+    - {fileID: 8300000, guid: 9202d0f015bff8b499717493808862f7, type: 3}
+    volume: 0.6
+    pitchJitter: 0.06
+    maxVoices: 2
+  buildDemolish:
+    clips:
+    - {fileID: 8300000, guid: 00f44c31ef0c5484f9ec4f08141ba1e9, type: 3}
+    - {fileID: 8300000, guid: fb2a642764019e044b05d1be9cf42f02, type: 3}
+    - {fileID: 8300000, guid: 723d05e4ecebd264498fcd84fd836453, type: 3}
+    - {fileID: 8300000, guid: ef0d826863075a54e88d1ecc25bffa07, type: 3}
+    volume: 0.6
+    pitchJitter: 0.06
+    maxVoices: 2
+  talentBuy:
+    clips:
+    - {fileID: 8300000, guid: c0de3be6dab16864cb7f90f2935e3daf, type: 3}
+    - {fileID: 8300000, guid: 4765f56acd9cc064fa99c2a1db387507, type: 3}
+    - {fileID: 8300000, guid: 5b7172c6f7ac5bc4ca980f7bc5c3870e, type: 3}
+    - {fileID: 8300000, guid: d4b367ec71ae96646b8044aba383cfd3, type: 3}
+    volume: 0.6
+    pitchJitter: 0.06
+    maxVoices: 2
+  talentFail:
+    clips:
+    - {fileID: 8300000, guid: 0eff5607decd9a64ba0410b8754208a4, type: 3}
+    volume: 0.5
+    pitchJitter: 0.06
+    maxVoices: 1
+  wallDestroy:
+    clips:
+    - {fileID: 8300000, guid: f13941188095e1a4ea0dcb69abc63bf2, type: 3}
+    - {fileID: 8300000, guid: a933b170f9cce4f408a8b7ab788fbbc3, type: 3}
+    - {fileID: 8300000, guid: 96b350758c7e8ee47bc41485c67cfaf5, type: 3}
+    volume: 0.8
+    pitchJitter: 0.06
+    maxVoices: 1
+  skillReady:
+    clips:
+    - {fileID: 8300000, guid: 6a38dca1289ca6b40934a5cd0f96efe8, type: 3}
+    - {fileID: 8300000, guid: 0b927f8f3da5e98499b935ee03d2b89c, type: 3}
+    - {fileID: 8300000, guid: ca65fc33cb23c184a8adbf38c6bc475e, type: 3}
+    - {fileID: 8300000, guid: 98f9d57b1a9127243802a4830af77133, type: 3}
+    volume: 0.5
+    pitchJitter: 0.06
+    maxVoices: 1
+  rallyCast:
+    clips:
+    - {fileID: 8300000, guid: 8e72c396f43122f4faf707a0e83174fe, type: 3}
+    - {fileID: 8300000, guid: 0dcbc3bc2dc82a846aae2432f0eed9e6, type: 3}
+    - {fileID: 8300000, guid: 467a42d3d169ffc44bc3c532d5c65c6b, type: 3}
+    - {fileID: 8300000, guid: ee30bbf1a39b1ac4ba1dcbdc77170403, type: 3}
+    volume: 0.7
+    pitchJitter: 0.06
+    maxVoices: 1
+  waveSpawn:
+    clips:
+    - {fileID: 8300000, guid: c8ca1a6d953e87748b74fe3e6c70893d, type: 3}
+    - {fileID: 8300000, guid: a5807797aa98bd04daff0901636a3554, type: 3}
+    - {fileID: 8300000, guid: 419d966869d70654cabdfd53cda70890, type: 3}
+    - {fileID: 8300000, guid: c4cdeeff15151a04a876627b00aab913, type: 3}
+    - {fileID: 8300000, guid: c6631b1e6a6ae2542bdbbf96b69168e7, type: 3}
+    - {fileID: 8300000, guid: c4f83476089686e4bbe4533694827007, type: 3}
+    - {fileID: 8300000, guid: 601e1e3c00c2b1f4a91e7d55796a5078, type: 3}
+    - {fileID: 8300000, guid: fe9f65806e5ecc445aa399f88178d759, type: 3}
+    volume: 0.4
+    pitchJitter: 0.06
+    maxVoices: 2

@@ -1,0 +1,424 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2395ae9b4bc97a24c9822fcdf42dc19b, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameThuThanh.Game.GameConfig
+  levelCount: 20
+  bossLevels: 050000000a0000000f00000014000000
+  startGold: 40
+  baseIncome: 1
+  wallHealth: 600
+  waveInterval: 9
+  firstWaveDelay: 2
+  demolishRefund: 0.5
+  buildCostGrowth: 1.7
+  upgradeCostGrowth: 1.6
+  maxBuildingLevel: 10
+  gridColumns: 4
+  gridRows: 3
+  globalDamage: 1.5
+  wallX: -14
+  fieldMinY: -4.2
+  fieldMaxY: 7.4
+  enemySpawnX: 18.5
+  allyHoldX: 6
+  allyAggro: 9
+  enemyAggro: 6
+  powerBudgetBase: 35
+  powerBudgetGrowth: 1.35
+  durationBase: 50
+  durationPerLevel: 5
+  enemyScalePerLevel: 0.06
+  enemyStartRate: 0.4
+  strongBiasPerLevel: 0.06
+  packPowerBase: 4
+  packPowerPerLevel: 2.5
+  packSpread: 2.5
+  bossUnitId: Paladin
+  bossName: "Ch\xFAa T\u1EC3 X\u01B0\u01A1ng"
+  bossHealth: 4000
+  bossDamageMultiplier: 5
+  bossScale: 2
+  bossBounty: 500
+  bossSpawnAt: 0.6
+  firstClearBonusPerLevel: 25
+  rainCooldown: 25
+  rainRadius: 2.5
+  rainDamage:
+  - 40
+  - 70
+  - 110
+  hornCooldown: 40
+  hornBonus:
+  - 0.25
+  - 0.35
+  - 0.45
+  hornDuration:
+  - 6
+  - 8
+  - 10
+  crownBonus: 0.1
+  buildings:
+  - id: hut
+    displayName: "Nh\xE0 d\xE2n"
+    unitId: Peasant
+    unitName: "N\xF4ng d\xE2n"
+    icon: {fileID: 2800000, guid: ec5d763eed532fb439e209776c8cf442, type: 3}
+    buildCost: 10
+    upgradeBaseCost: 12
+    unlockTalent: 
+  - id: range
+    displayName: "Tr\u01B0\u1EDDng b\u1EAFn"
+    unitId: Archer
+    unitName: "Cung th\u1EE7"
+    icon: {fileID: 2800000, guid: 54ddd64caedc8e94ea4e7afc10d0014a, type: 3}
+    buildCost: 35
+    upgradeBaseCost: 40
+    unlockTalent: unlock_range
+  - id: barracks
+    displayName: "Doanh tr\u1EA1i"
+    unitId: Knight
+    unitName: "K\u1EF5 s\u0129"
+    icon: {fileID: 2800000, guid: 80a6b8a3afa562e43a33ed6f0904225b, type: 3}
+    buildCost: 90
+    upgradeBaseCost: 100
+    unlockTalent: unlock_barracks
+  - id: tower
+    displayName: "Th\xE1p ph\xE9p"
+    unitId: Mage
+    unitName: "Ph\xE1p s\u01B0"
+    icon: {fileID: 2800000, guid: f240f774dc92db84daff4e3a390cde83, type: 3}
+    buildCost: 220
+    upgradeBaseCost: 240
+    unlockTalent: unlock_tower
+  - id: chapel
+    displayName: "Nh\xE0 nguy\u1EC7n"
+    unitId: Wizard
+    unitName: "Tu s\u0129"
+    icon: {fileID: 2800000, guid: 28b49e1ed266c0a42be06239746ddf86, type: 3}
+    buildCost: 300
+    upgradeBaseCost: 320
+    unlockTalent: unlock_chapel
+  - id: stable
+    displayName: "Chu\u1ED3ng ng\u1EF1a"
+    unitId: Cavalryman
+    unitName: "K\u1EF5 binh"
+    icon: {fileID: 2800000, guid: 4f38a70e38972314d8241463f467767a, type: 3}
+    buildCost: 600
+    upgradeBaseCost: 650
+    unlockTalent: unlock_stable
+  - id: temple
+    displayName: "Th\xE1nh \u0111i\u1EC7n"
+    unitId: Paladin
+    unitName: "Th\xE1nh k\u1EF5 s\u0129"
+    icon: {fileID: 2800000, guid: 4ac14203aca830548a5cf86a93b1e050, type: 3}
+    buildCost: 1500
+    upgradeBaseCost: 1600
+    unlockTalent: unlock_temple
+  - id: academy
+    displayName: "H\u1ECDc vi\u1EC7n ph\xE9p"
+    unitId: Archmage
+    unitName: "\u0110\u1EA1i ph\xE1p s\u01B0"
+    icon: {fileID: 2800000, guid: ef5ee00c8ee2be84286235632f4ff1d9, type: 3}
+    buildCost: 4000
+    upgradeBaseCost: 4200
+    unlockTalent: unlock_academy
+  enemies:
+  - unitId: Peasant
+    displayName: "N\xF4ng d\xE2n x\u01B0\u01A1ng"
+    power: 1
+    bounty: 1
+    fromLevel: 1
+  - unitId: Archer
+    displayName: "Cung th\u1EE7 x\u01B0\u01A1ng"
+    power: 2
+    bounty: 3
+    fromLevel: 2
+  - unitId: Knight
+    displayName: "K\u1EF5 s\u0129 x\u01B0\u01A1ng"
+    power: 5
+    bounty: 6
+    fromLevel: 3
+  - unitId: Mage
+    displayName: "Ph\xE1p s\u01B0 x\u01B0\u01A1ng"
+    power: 7
+    bounty: 8
+    fromLevel: 5
+  - unitId: Wizard
+    displayName: "Tu s\u0129 x\u01B0\u01A1ng"
+    power: 10
+    bounty: 10
+    fromLevel: 9
+  - unitId: Cavalryman
+    displayName: "K\u1EF5 binh x\u01B0\u01A1ng"
+    power: 15
+    bounty: 18
+    fromLevel: 8
+  - unitId: Paladin
+    displayName: "Th\xE1nh k\u1EF5 s\u0129 x\u01B0\u01A1ng"
+    power: 30
+    bounty: 36
+    fromLevel: 11
+  talents:
+  - id: start_gold
+    displayName: "Kho l\u01B0\u01A1ng"
+    description: "+20 v\xE0ng kh\u1EDFi \u0111\u1EA7u m\u1ED7i b\u1EADc."
+    branch: "Kinh t\u1EBF"
+    effect: 0
+    value: 20
+    maxRank: 5
+    baseCost: 10
+    costGrowth: 2
+    requires: 
+    icon: {fileID: 2800000, guid: 8428108e027443c4c8129968bc027f96, type: 3}
+  - id: income
+    displayName: "Thu\u1EBF ch\u1EE3"
+    description: "+0,5 v\xE0ng m\u1ED7i gi\xE2y m\u1ED7i b\u1EADc."
+    branch: "Kinh t\u1EBF"
+    effect: 1
+    value: 0.5
+    maxRank: 5
+    baseCost: 20
+    costGrowth: 2
+    requires: start_gold
+    icon: {fileID: 2800000, guid: dd84e011e07dbe14da0ba0a8400a3da0, type: 3}
+  - id: bounty
+    displayName: "Treo th\u01B0\u1EDFng"
+    description: "+15% v\xE0ng khi h\u1EA1 \u0111\u1ECBch m\u1ED7i b\u1EADc."
+    branch: "Kinh t\u1EBF"
+    effect: 2
+    value: 0.15
+    maxRank: 4
+    baseCost: 40
+    costGrowth: 2
+    requires: income
+    icon: {fileID: 2800000, guid: f52b635f093baa74f9e0273603076532, type: 3}
+  - id: refund
+    displayName: "Th\u1EE3 ph\xE1 d\u1EE1"
+    description: "Ph\xE1 c\xF4ng tr\xECnh ho\xE0n th\xEAm 15% v\xE0ng m\u1ED7i b\u1EADc."
+    branch: "Kinh t\u1EBF"
+    effect: 3
+    value: 0.15
+    maxRank: 2
+    baseCost: 30
+    costGrowth: 2
+    requires: start_gold
+    icon: {fileID: 2800000, guid: 1c79af1a39a1e904caa96200f3134e51, type: 3}
+  - id: wall_hp
+    displayName: "T\u01B0\u1EDDng \u0111\xE1"
+    description: "+25% m\xE1u t\u01B0\u1EDDng th\xE0nh m\u1ED7i b\u1EADc."
+    branch: "Th\xE0nh"
+    effect: 4
+    value: 0.25
+    maxRank: 5
+    baseCost: 15
+    costGrowth: 2
+    requires: 
+    icon: {fileID: 2800000, guid: e8b87f50003441e41bdcf03f787e414b, type: 3}
+  - id: wall_regen
+    displayName: "Th\u1EE3 x\xE2y"
+    description: "T\u01B0\u1EDDng t\u1EF1 h\u1ED3i 0,3% m\xE1u t\u1ED1i \u0111a m\u1ED7i
+      gi\xE2y m\u1ED7i b\u1EADc."
+    branch: "Th\xE0nh"
+    effect: 5
+    value: 0.003
+    maxRank: 3
+    baseCost: 60
+    costGrowth: 2
+    requires: wall_hp
+    icon: {fileID: 2800000, guid: 6ba48c745c04eea4fbdbf63db423df04, type: 3}
+  - id: wall_archers
+    displayName: "L\xEDnh g\xE1c"
+    description: "+3 cung th\u1EE7 \u0111\u1EE9ng tr\xEAn t\u01B0\u1EDDng, b\u1EAFn
+      xa h\u01A1n 50%."
+    branch: "Th\xE0nh"
+    effect: 6
+    value: 3
+    maxRank: 3
+    baseCost: 80
+    costGrowth: 2
+    requires: wall_hp
+    icon: {fileID: 2800000, guid: 5ea96903b6baa9747b93fe8a4cf695f4, type: 3}
+  - id: damage
+    displayName: "L\xF2 r\xE8n"
+    description: "+8% s\xE1t th\u01B0\u01A1ng cho m\u1ECDi l\xEDnh m\u1ED7i b\u1EADc."
+    branch: "Qu\xE2n"
+    effect: 7
+    value: 0.08
+    maxRank: 5
+    baseCost: 25
+    costGrowth: 2
+    requires: 
+    icon: {fileID: 2800000, guid: a5277a6127c5bdb4690c631a310532c5, type: 3}
+  - id: health
+    displayName: "Gi\xE1p x\xEDch"
+    description: "+8% m\xE1u cho m\u1ECDi l\xEDnh m\u1ED7i b\u1EADc."
+    branch: "Qu\xE2n"
+    effect: 8
+    value: 0.08
+    maxRank: 5
+    baseCost: 25
+    costGrowth: 2
+    requires: 
+    icon: {fileID: 2800000, guid: aa8b4cd5f8bbca445a444c8b9f3eb790, type: 3}
+  - id: drill
+    displayName: "Thao luy\u1EC7n"
+    description: "Gi\u1EA3m 7% th\u1EDDi gian gi\u1EEFa hai \u0111\u1EE3t qu\xE2n
+      m\u1ED7i b\u1EADc."
+    branch: "Qu\xE2n"
+    effect: 9
+    value: 0.07
+    maxRank: 4
+    baseCost: 50
+    costGrowth: 2
+    requires: damage
+    icon: {fileID: 2800000, guid: 8e94db647f6832040ad175d5c1cb898d, type: 3}
+  - id: march
+    displayName: "H\xE0nh qu\xE2n"
+    description: "+10% t\u1ED1c \u0111\u1ED9 ch\u1EA1y m\u1ED7i b\u1EADc."
+    branch: "Qu\xE2n"
+    effect: 10
+    value: 0.1
+    maxRank: 3
+    baseCost: 40
+    costGrowth: 2
+    requires: health
+    icon: {fileID: 2800000, guid: 4718db5476ce22e46a7cebb39f752de5, type: 3}
+  - id: skill_rain
+    displayName: "M\u01B0a t\xEAn"
+    description: "M\u1EDF k\u1EF9 n\u0103ng M\u01B0a t\xEAn: b\u1EA5m v\xE0o chi\u1EBFn
+      tr\u01B0\u1EDDng, t\xEAn tr\xFAt xu\u1ED1ng m\u1ECDi \u0111\u1ECBch trong v\xF9ng.
+      B\u1EADc sau m\u1EA1nh h\u01A1n."
+    branch: "K\u1EF9 n\u0103ng"
+    effect: 11
+    value: 1
+    maxRank: 3
+    baseCost: 100
+    costGrowth: 2
+    requires: unlock_range
+    icon: {fileID: 2800000, guid: ccd282a94fa19374ba0bf556488e1cf9, type: 3}
+  - id: skill_horn
+    displayName: "K\xE8n xung tr\u1EADn"
+    description: "M\u1EDF k\u1EF9 n\u0103ng K\xE8n xung tr\u1EADn: to\xE0n qu\xE2n
+      t\u0103ng s\xE1t th\u01B0\u01A1ng v\xE0 t\u1ED1c \u0111\u1ED9 trong v\xE0i
+      gi\xE2y. B\u1EADc sau m\u1EA1nh v\xE0 l\xE2u h\u01A1n."
+    branch: "K\u1EF9 n\u0103ng"
+    effect: 12
+    value: 1
+    maxRank: 3
+    baseCost: 150
+    costGrowth: 2
+    requires: unlock_barracks
+    icon: {fileID: 2800000, guid: d987ba9fdc254444c81101d221ab5f75, type: 3}
+  - id: unlock_range
+    displayName: "Tr\u01B0\u1EDDng b\u1EAFn"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh Cung th\u1EE7."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 30
+    costGrowth: 2
+    requires: 
+    icon: {fileID: 2800000, guid: 8d9c3f78de9dd9b4c917c17def4835d1, type: 3}
+  - id: unlock_barracks
+    displayName: "Doanh tr\u1EA1i"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh K\u1EF5 s\u0129."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 120
+    costGrowth: 2
+    requires: unlock_range
+    icon: {fileID: 2800000, guid: e83db94207088ce4b9f5b60e64f28dc7, type: 3}
+  - id: unlock_tower
+    displayName: "Th\xE1p ph\xE9p"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh Ph\xE1p s\u01B0."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 300
+    costGrowth: 2
+    requires: unlock_barracks
+    icon: {fileID: 2800000, guid: d3da69433552f6842b0da4a0fb3d04e8, type: 3}
+  - id: unlock_chapel
+    displayName: "Nh\xE0 nguy\u1EC7n"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh Tu s\u0129 h\u1ED3i m\xE1u."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 450
+    costGrowth: 2
+    requires: unlock_tower
+    icon: {fileID: 2800000, guid: 11be871825793704385e5dd20f38d2a4, type: 3}
+  - id: unlock_stable
+    displayName: "Chu\u1ED3ng ng\u1EF1a"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh K\u1EF5 binh."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 700
+    costGrowth: 2
+    requires: unlock_chapel
+    icon: {fileID: 2800000, guid: 2ffec9fc2d5156d45a15be3d3a141bf4, type: 3}
+  - id: unlock_temple
+    displayName: "Th\xE1nh \u0111i\u1EC7n"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh Th\xE1nh k\u1EF5 s\u0129."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 1200
+    costGrowth: 2
+    requires: unlock_stable
+    icon: {fileID: 2800000, guid: f9e263f0c425bc34c94fc6728863a6e2, type: 3}
+  - id: unlock_academy
+    displayName: "H\u1ECDc vi\u1EC7n ph\xE9p"
+    description: "Cho ph\xE9p x\xE2y c\xF4ng tr\xECnh sinh \u0110\u1EA1i ph\xE1p
+      s\u01B0."
+    branch: "C\xF4ng tr\xECnh"
+    effect: 13
+    value: 1
+    maxRank: 1
+    baseCost: 2500
+    costGrowth: 2
+    requires: unlock_temple
+    icon: {fileID: 2800000, guid: 4fb88fcf256558249a18d2c79ef653d5, type: 3}
+  ui:
+    panel: {fileID: 2800000, guid: 9201f5027373bac47a821da9acb53037, type: 3}
+    plate: {fileID: 2800000, guid: 76dc8eaf586f7e64ea61077b2f16bd0a, type: 3}
+    plateGold: {fileID: 2800000, guid: 835db71f8a083474581e1d88a6cd0c27, type: 3}
+    plateRed: {fileID: 2800000, guid: 54c2134a669dab74cba49d31f98f0e7e, type: 3}
+    slot: {fileID: 2800000, guid: ca1ab62ebca01bb41b053b5941f149a8, type: 3}
+    coin: {fileID: 2800000, guid: afb9c0f957a9b9e47a402c7b69307480, type: 3}
+    soul: {fileID: 2800000, guid: 26d0269dbd0970a48ab4b6dfe46aaba4, type: 3}
+    crown: {fileID: 2800000, guid: ff955efbed771da4e91e5f5720bb3213, type: 3}
+    enemyIcon: {fileID: 2800000, guid: 6fbdc856783651144a584395642c8319, type: 3}
+    armyIcon: {fileID: 2800000, guid: 28b49e1ed266c0a42be06239746ddf86, type: 3}
+    demolish: {fileID: 2800000, guid: ba4fe5a1269e7424d89bb21b486faa90, type: 3}
+    talentFrame: {fileID: 2800000, guid: 385f0f086cb9bbe4093b7c9449af4dc2, type: 3}
+    talentFrameLocked: {fileID: 2800000, guid: fd72c4b108ffa59419f47c7d03045b74, type: 3}
+    talentFrameMaxed: {fileID: 2800000, guid: c8b9ef65986280943a161aa12a532971, type: 3}
+    talentFrameUnaffordable: {fileID: 2800000, guid: fc56ec06cc763b34dba6050d20ebf934, type: 3}
+    talentIconBg: {fileID: 2800000, guid: b360487c76c2d894db1c7efb59264b73, type: 3}
+    talentIconBgDisabled: {fileID: 2800000, guid: 837ad845b47a09946b818c23542fab9d, type: 3}
+    lockIcon: {fileID: 2800000, guid: 293da763047780047a8bb07f3afb325f, type: 3}
+    barTrack: {fileID: 2800000, guid: d0fa39f2e72d98849b9184298d58c37e, type: 3}
+    barFill: {fileID: 2800000, guid: c418fb0faa9845d448669a25aecb97ae, type: 3}
+    bossBarFrame: {fileID: 2800000, guid: 03cb81d6ba4b41d499f808c951b6a2ec, type: 3}
+    bossBarFill: {fileID: 2800000, guid: b41d499fa36b68d44bf48ce7f23b8386, type: 3}
+    tooltip: {fileID: 2800000, guid: 25837ef3e6fd02246b19c1d096bc3ae9, type: 3}
+    wallBackdrop: {fileID: 2800000, guid: 6b983f641f3237546b0ef20af1d0b6f6, type: 3}
